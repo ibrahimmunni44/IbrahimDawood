@@ -41,11 +41,14 @@
     main {
       width: calc(100% - 64px);
       margin-left: 64px;
-      transition: width .28s ease, margin-left .28s ease;
+      transform: translateX(0);
+      transition: transform .28s ease;
+      will-change: transform;
     }
     body.sidebar-open main {
-      width: calc(100% - 224px);
-      margin-left: 224px;
+      width: calc(100% - 64px);
+      margin-left: 64px;
+      transform: translateX(160px);
     }
     .navbar {
       display: flex;
@@ -190,7 +193,7 @@
       .site-header { width: 64px; padding: 15px 8px; }
       .site-header.is-expanded { width: min(218px, 78vw); }
       main { width: calc(100% - 64px); margin-left: 64px; }
-      body.sidebar-open main { width: calc(100% - min(218px, 78vw)); margin-left: min(218px, 78vw); }
+      body.sidebar-open main { width: calc(100% - 64px); margin-left: 64px; transform: translateX(calc(min(218px, 78vw) - 64px)); }
       .sidebar-top { gap: 10px; }
       .menu-toggle { flex-basis: 42px; }
       .nav-links { gap: 7px; }
