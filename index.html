@@ -11,8 +11,10 @@
   <style>
     :root {
       --charcoal: #211C19;
-      --white: #ffffff;
+      --panel: #2A2420;
+      --white: #FFFFFF;
       --bronze: #B88A55;
+      --muted: rgba(255,255,255,.62);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -28,98 +30,109 @@
       top: 0;
       z-index: 1000;
       width: 100%;
-      background: var(--charcoal);
-      border-bottom: 1px solid rgba(255,255,255,.08);
+      padding: 18px 24px 0;
+      background: linear-gradient(180deg, rgba(33,28,25,.98), rgba(33,28,25,.82));
     }
     .navbar {
-      width: min(100% - 64px, 1280px);
-      min-height: 82px;
+      position: relative;
+      width: min(100%, 1220px);
+      min-height: 76px;
       margin: 0 auto;
-      display: flex;
+      padding: 0 25px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
       align-items: center;
-      justify-content: space-between;
+      gap: 24px;
+      background: var(--panel);
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: 15px;
+      box-shadow: 0 12px 35px rgba(0,0,0,.14);
     }
     .brand {
+      justify-self: start;
       display: inline-flex;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
       color: var(--white);
       text-decoration: none;
-      font-size: 21px;
+      font-size: 19px;
       font-weight: 700;
-      letter-spacing: -.8px;
+      letter-spacing: -.7px;
     }
     .brand-mark {
-      width: 38px;
-      height: 38px;
+      width: 39px;
+      height: 39px;
       display: grid;
       place-items: center;
-      border: 1px solid var(--bronze);
-      border-radius: 10px;
+      border: 1px solid rgba(184,138,85,.75);
+      border-radius: 11px;
       color: var(--bronze);
-      font-size: 14px;
+      font-size: 13px;
+      font-weight: 700;
       letter-spacing: -1px;
+      background: rgba(184,138,85,.07);
     }
     .brand-name span { color: var(--bronze); }
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 38px;
+      justify-content: center;
+      gap: 7px;
       margin: 0;
       padding: 0;
       list-style: none;
     }
-    .nav-links a {
+    .nav-links a:not(.nav-cta) {
       position: relative;
-      display: inline-block;
-      padding: 10px 0;
-      color: var(--white);
-      font-size: 16px;
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: 0 15px;
+      border-radius: 9px;
+      color: var(--muted);
+      font-size: 14px;
       font-weight: 500;
       text-decoration: none;
-      transition: color .25s ease;
+      transition: color .2s ease, background .2s ease;
     }
-    .nav-links a::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: 3px;
-      width: 0;
-      height: 1px;
-      background: var(--bronze);
-      transition: width .25s ease;
+    .nav-links a:not(.nav-cta):hover,
+    .nav-links a:not(.nav-cta):focus-visible {
+      color: var(--bronze);
+      background: rgba(184,138,85,.09);
     }
-    .nav-links a:hover,
-    .nav-links a:focus-visible { color: var(--bronze); }
-    .nav-links a:hover::after,
-    .nav-links a:focus-visible::after { width: 100%; }
+    .nav-actions {
+      justify-self: end;
+      display: flex;
+      align-items: center;
+    }
     .nav-cta {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-height: 44px;
-      padding: 0 24px;
+      min-height: 43px;
+      padding: 0 22px;
       border: 1px solid var(--bronze);
-      border-radius: 20px;
+      border-radius: 9px;
       background: var(--bronze);
       color: var(--charcoal);
-      font-size: 16px;
-      font-weight: 600;
+      font-size: 14px;
+      font-weight: 700;
       text-decoration: none;
       white-space: nowrap;
-      transition: transform .25s ease, box-shadow .25s ease;
+      transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
     }
     .nav-cta:hover,
     .nav-cta:focus-visible {
-      transform: scale(1.05);
-      box-shadow: 0 5px 18px rgba(184,138,85,.22);
+      transform: translateY(-2px);
+      background: #c99a64;
+      box-shadow: 0 7px 20px rgba(184,138,85,.2);
     }
     .menu-toggle {
       display: none;
-      width: 44px;
-      height: 44px;
-      padding: 10px;
-      border: 1px solid rgba(255,255,255,.18);
+      width: 42px;
+      height: 42px;
+      padding: 9px;
+      border: 1px solid rgba(255,255,255,.15);
       border-radius: 9px;
       background: transparent;
       cursor: pointer;
@@ -133,59 +146,49 @@
       background: var(--white);
       transition: transform .25s ease, opacity .25s ease;
     }
-    .menu-toggle[aria-expanded="true"] span:first-child {
-      transform: translateY(7px) rotate(45deg);
-    }
+    .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(7px) rotate(45deg); }
     .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
-    .menu-toggle[aria-expanded="true"] span:last-child {
-      transform: translateY(-7px) rotate(-45deg);
-    }
-    @media (max-width: 700px) {
+    .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-7px) rotate(-45deg); }
+    @media (max-width: 820px) {
+      .site-header { padding: 12px 16px 0; }
       .navbar {
-        width: calc(100% - 40px);
-        min-height: 72px;
+        min-height: 68px;
+        padding: 0 16px;
+        grid-template-columns: 1fr auto;
+        gap: 12px;
       }
-      .menu-toggle { display: block; }
+      .menu-toggle { display: block; justify-self: end; }
+      .nav-actions { display: none; }\n      .mobile-contact { display: list-item; }
       .nav-links {
         position: absolute;
-        top: 100%;
+        top: calc(100% + 9px);
         left: 0;
         right: 0;
         display: flex;
         flex-direction: column;
         align-items: stretch;
         gap: 4px;
-        padding: 10px 20px 20px;
-        background: var(--charcoal);
-        border-bottom: 1px solid rgba(255,255,255,.08);
+        padding: 12px;
+        background: var(--panel);
+        border: 1px solid rgba(255,255,255,.1);
+        border-radius: 13px;
+        box-shadow: 0 16px 35px rgba(0,0,0,.28);
         visibility: hidden;
         opacity: 0;
-        transform: translateY(-8px);
+        transform: translateY(-7px);
         transition: opacity .2s ease, transform .2s ease, visibility .2s;
       }
-      .nav-links.is-open {
-        visibility: visible;
-        opacity: 1;
-        transform: translateY(0);
-      }
-      .nav-links a {
-        display: block;
-        padding: 13px 4px;
-      }
-      .nav-links a::after { bottom: 7px; }
-      .nav-links .nav-cta {
-        display: inline-flex;
-        align-self: flex-start;
-        margin-top: 8px;
-        padding: 0 24px;
-      }
-      .nav-links .nav-cta::after { display: none; }
+      .nav-links.is-open { visibility: visible; opacity: 1; transform: translateY(0); }
+      .nav-links a:not(.nav-cta) { display: flex; min-height: 44px; padding: 0 13px; }
+      .nav-links .nav-cta { display: flex; width: 100%; margin-top: 5px; }
+    }
+    @media (max-width: 420px) {
+      .brand { font-size: 17px; }
+      .brand-mark { width: 36px; height: 36px; }
+      .site-header { padding-left: 12px; padding-right: 12px; }
     }
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        scroll-behavior: auto !important;
-        transition-duration: .01ms !important;
-      }
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
     }
   </style>
 </head>
@@ -204,7 +207,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#work">Work</a></li>
-        <li><a class="nav-cta" href="#contact">Contact</a></li>
+        <li class="mobile-contact"><a class="nav-cta" href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
