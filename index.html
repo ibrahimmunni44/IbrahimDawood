@@ -93,6 +93,27 @@
     .nav-links a:focus-visible { color: var(--bronze); }
     .nav-links a:hover::after,
     .nav-links a:focus-visible::after { width: 100%; }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 24px;
+      border: 1px solid var(--bronze);
+      border-radius: 20px;
+      background: var(--bronze);
+      color: var(--charcoal);
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .nav-cta:hover,
+    .nav-cta:focus-visible {
+      transform: scale(1.05);
+      box-shadow: 0 5px 18px rgba(184,138,85,.22);
+    }
     .menu-toggle {
       display: none;
       width: 44px;
@@ -152,6 +173,13 @@
         padding: 13px 4px;
       }
       .nav-links a::after { bottom: 7px; }
+      .nav-links .nav-cta {
+        display: inline-flex;
+        align-self: flex-start;
+        margin-top: 8px;
+        padding: 0 24px;
+      }
+      .nav-links .nav-cta::after { display: none; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
@@ -176,6 +204,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#work">Work</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
