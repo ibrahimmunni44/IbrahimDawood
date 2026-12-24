@@ -191,6 +191,179 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
     }
+
+    /* Hero section */
+    .hero {
+      --lime: #d0df00;
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      grid-template-columns: 57% 43%;
+      min-height: min(790px, calc(100vh - 112px));
+      overflow: hidden;
+      background: #0b0c08;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background:
+        linear-gradient(61deg, transparent 0 23%, rgba(255,255,255,.035) 23.1% 39%, transparent 39.1%),
+        linear-gradient(118deg, transparent 0 42%, rgba(0,0,0,.25) 42.1% 58%, transparent 58.1%),
+        #0b0c08;
+      clip-path: polygon(0 0, 62% 0, 43% 100%, 0 100%);
+    }
+    .hero-copy {
+      z-index: 3;
+      align-self: center;
+      width: min(100% - 80px, 760px);
+      margin-left: max(6.2vw, calc((100vw - 1440px) / 2));
+      padding: 70px 0 80px;
+    }
+    .hero-eyebrow {
+      margin: 0 0 18px;
+      color: var(--lime);
+      font-size: clamp(18px, 1.45vw, 25px);
+      font-weight: 800;
+      letter-spacing: -.5px;
+    }
+    .hero h1 {
+      max-width: 790px;
+      margin: 0;
+      color: #fff;
+      font-size: clamp(43px, 4.55vw, 76px);
+      line-height: 1.16;
+      font-weight: 800;
+      letter-spacing: -2.8px;
+    }
+    .hero-description {
+      margin: 30px 0 0;
+      color: rgba(255,255,255,.72);
+      font-size: clamp(15px, 1.13vw, 19px);
+      line-height: 1.65;
+      font-weight: 400;
+    }
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
+      margin-top: 58px;
+    }
+    .hero-download, .hero-video {
+      min-height: 66px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 13px;
+      padding: 0 35px;
+      font-size: 15px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .hero-download {
+      min-width: 230px;
+      color: #11120b;
+      background: var(--lime);
+    }
+    .hero-download:hover, .hero-video:hover { transform: translateY(-3px); }
+    .download-icon {
+      font-size: 26px;
+      line-height: 1;
+      font-weight: 500;
+    }
+    .hero-video {
+      min-width: 260px;
+      color: #fff;
+      background: rgba(255,255,255,.045);
+    }
+    .play-icon {
+      width: 18px;
+      height: 18px;
+      display: inline-grid;
+      place-items: center;
+      border-radius: 50%;
+      color: #101108;
+      background: var(--lime);
+      font-size: 9px;
+      padding-left: 2px;
+    }
+    .hero-portrait {
+      position: absolute;
+      z-index: 0;
+      top: 0;
+      right: 0;
+      width: 43.5%;
+      height: 100%;
+      overflow: hidden;
+      background: #c6c9c0;
+      clip-path: polygon(24% 0, 100% 0, 100% 100%, 45% 100%, 0 33%);
+    }
+    .hero-portrait img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center 18%;
+    }
+    .hero-chevron {
+      position: absolute;
+      z-index: 2;
+      top: 17%;
+      left: 51.2%;
+      width: 12%;
+      height: 56%;
+      background: var(--lime);
+      clip-path: polygon(42% 0, 66% 0, 18% 50%, 100% 100%, 76% 100%, 0 50%);
+      pointer-events: none;
+    }
+    .hero-green-line {
+      position: absolute;
+      z-index: 2;
+      left: 53.2%;
+      bottom: -4%;
+      width: 4px;
+      height: 28%;
+      background: #26d34b;
+      transform: rotate(-29deg);
+      transform-origin: top;
+      pointer-events: none;
+    }
+    @media (max-width: 900px) {
+      .hero { min-height: 690px; grid-template-columns: 1fr; }
+      .hero-copy { width: min(62%, 650px); margin-left: 5vw; padding: 85px 0; }
+      .hero h1 { font-size: clamp(38px, 6vw, 58px); letter-spacing: -1.8px; }
+      .hero-portrait { width: 48%; opacity: .9; }
+      .hero-chevron { left: 49%; width: 11%; }
+      .hero-description { max-width: 470px; }
+      .desktop-break { display: none; }
+      .hero-buttons { gap: 10px; margin-top: 38px; }
+      .hero-download, .hero-video { min-width: 0; min-height: 58px; padding: 0 19px; font-size: 12px; }
+    }
+    @media (max-width: 620px) {
+      .hero { min-height: 760px; align-content: start; }
+      .hero-copy { width: auto; margin: 0; padding: 65px 25px 300px; }
+      .hero-eyebrow { margin-bottom: 14px; font-size: 17px; }
+      .hero h1 { font-size: clamp(36px, 10vw, 51px); line-height: 1.12; letter-spacing: -1.6px; }
+      .hero-description { margin-top: 20px; font-size: 14px; line-height: 1.55; }
+      .hero-buttons { margin-top: 28px; gap: 9px; }
+      .hero-download, .hero-video { min-height: 52px; padding: 0 14px; font-size: 10px; gap: 8px; }
+      .hero-download { min-width: 145px; }
+      .hero-video { min-width: 160px; }
+      .hero-portrait {
+        top: auto;
+        bottom: 0;
+        width: 100%;
+        height: 43%;
+        clip-path: polygon(23% 0, 100% 0, 100% 100%, 0 100%);
+      }
+      .hero-portrait img { object-position: center 20%; }
+      .hero-chevron { top: auto; bottom: 34%; left: 5%; width: 17%; height: 20%; transform: rotate(90deg); }
+      .hero-green-line { display: none; }
+      .hero::before { clip-path: none; }
+    }
   </style>
 </head>
 <body>
@@ -213,6 +386,25 @@
       </ul>
     </nav>
   </header>
+  <main id="home">
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">Hello I'm Mezbah</p>
+        <h1>CREATIVE DESIGNER<br>BASED IN USA</h1>
+        <p class="hero-description">As a passionate UI/UX Designer, I thrive on creating beautiful and<br class="desktop-break"> intuitive digital experiences that delight users.</p>
+        <div class="hero-buttons">
+          <a class="hero-download" href="#contact">DOWNLOAD CV <span class="download-icon" aria-hidden="true">↓</span></a>
+          <a class="hero-video" href="#work"><span class="play-icon" aria-hidden="true">▶</span> WATCH THE VIDEO</a>
+        </div>
+      </div>
+      <div class="hero-portrait" role="img" aria-label="Portrait">
+        <img src="bilal.webp" alt="Portrait">
+      </div>
+      <span class="hero-chevron" aria-hidden="true"></span>
+      <span class="hero-green-line" aria-hidden="true"></span>
+    </section>
+  </main>
+
   <script>
     const toggle = document.querySelector('.menu-toggle');
     const links = document.querySelector('.nav-links');
