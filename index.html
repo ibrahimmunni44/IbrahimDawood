@@ -306,8 +306,8 @@
       width: 100%;
       height: 100%;
       display: block;
-      object-fit: cover;
-      object-position: center 18%;
+      object-fit: contain;
+      object-position: center bottom;
     }
     .hero-chevron {
       position: absolute;
@@ -360,7 +360,7 @@
         height: 43%;
         clip-path: polygon(23% 0, 100% 0, 100% 100%, 0 100%);
       }
-      .hero-portrait img { object-position: center 20%; }
+      .hero-portrait img { object-fit: contain; object-position: center bottom; }
       .hero-chevron { top: auto; bottom: 34%; left: 5%; width: 17%; height: 20%; transform: rotate(90deg); }
       .hero-green-line { display: none; }
       .hero::before { clip-path: none; }
