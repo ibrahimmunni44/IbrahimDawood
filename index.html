@@ -390,66 +390,40 @@
 
 
 
-/* MY JOURNEY — interactive isometric 3D skill world */
-.journey-section{--ja:#d0df00;position:relative;isolation:isolate;overflow:hidden;padding:clamp(64px,7vw,104px) clamp(18px,4vw,64px) 76px;background:#090b08;color:#f4f6eb}
-.journey-section:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 48%,rgba(208,223,0,.09),transparent 55%),linear-gradient(180deg,#0b0d09,#080a08)}
-.journey-section:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.2;background-image:radial-gradient(#d0df00 1px,transparent 1.5px);background-size:76px 76px;mask-image:linear-gradient(180deg,#000,transparent 90%)}
+
+/* Three.js MY JOURNEY experience */
+.journey-section{--ja:#d0df00;position:relative;isolation:isolate;overflow:hidden;padding:clamp(64px,7vw,100px) clamp(16px,4vw,60px) 72px;background:#090b08;color:#f5f6ee}
+.journey-section:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 42%,rgba(208,223,0,.075),transparent 58%),linear-gradient(180deg,#0b0d09,#080a08)}
 .journey-inner{width:min(1500px,100%);margin:auto}
 .journey-heading-wrap{display:flex;align-items:end;justify-content:space-between;gap:24px;margin:0 auto 24px}
-.journey-kicker{margin:0 0 15px;color:var(--ja);font-size:10px;font-weight:800;letter-spacing:3px}
+.journey-kicker{margin:0 0 14px;color:var(--ja);font-size:10px;font-weight:800;letter-spacing:3px}
 .journey-heading{margin:0;color:#fff;font-size:clamp(44px,6vw,82px);line-height:.92;letter-spacing:-.075em;font-weight:850}
 .journey-heading span{color:var(--ja)}
-.journey-subtitle{max-width:360px;margin:0 0 5px;color:rgba(255,255,255,.58);font-size:13px;line-height:1.8;text-align:right}
-.journey-scene-shell{position:relative;min-height:clamp(480px,57vw,720px);overflow:hidden;border:1px solid rgba(208,223,0,.14);background:radial-gradient(ellipse at 50% 50%,rgba(208,223,0,.045),transparent 62%),#080b09;box-shadow:0 30px 90px rgba(0,0,0,.42),inset 0 1px rgba(255,255,255,.035)}
-.journey-scene-shell:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(135deg,rgba(255,255,255,.025),transparent 38%),linear-gradient(0deg,rgba(0,0,0,.2),transparent 50%)}
-.journey-scene-meta{position:absolute;z-index:5;top:22px;left:24px;display:flex;gap:10px;align-items:center;color:rgba(255,255,255,.48);font-size:9px;font-weight:750;letter-spacing:1.8px;text-transform:uppercase}
-.journey-scene-meta:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ja);box-shadow:0 0 12px var(--ja)}
-.journey-scene-status{position:absolute;z-index:5;top:20px;right:24px;color:rgba(255,255,255,.42);font:10px monospace;letter-spacing:1px}
-.journey-world{position:absolute;left:50%;top:51%;width:min(900px,88vw);height:570px;transform:translate(-50%,-50%) scale(var(--world-scale,1));transform-origin:center;perspective:1200px}
-.journey-world-plane{position:absolute;inset:5% 2%;transform:rotateX(59deg) rotateZ(-35deg);transform-style:preserve-3d}
-.journey-floor{position:absolute;inset:0;border:1px solid rgba(208,223,0,.18);background-color:#0a0e0b;background-image:linear-gradient(rgba(208,223,0,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(208,223,0,.12) 1px,transparent 1px);background-size:48px 48px;box-shadow:0 35px 70px rgba(0,0,0,.55);transform:translateZ(-5px)}
-.journey-circuit{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:translateZ(2px)}
-.journey-circuit path{fill:none;stroke:rgba(208,223,0,.65);stroke-width:1.5;stroke-linecap:round;stroke-dasharray:7 7;filter:drop-shadow(0 0 5px rgba(208,223,0,.38));animation:jCircuitFlow 12s linear infinite}
-.journey-circuit path:nth-child(even){animation-direction:reverse}
-.journey-station{position:absolute;z-index:4;width:160px;height:112px;padding:0;border:0;background:none;color:#fff;cursor:pointer;transform:translate(-50%,-50%) translateZ(12px);transform-style:preserve-3d}
-.journey-station:nth-of-type(1){left:17%;top:23%}.journey-station:nth-of-type(2){left:50%;top:12%}.journey-station:nth-of-type(3){left:82%;top:28%}.journey-station:nth-of-type(4){left:18%;top:76%}.journey-station:nth-of-type(5){left:51%;top:83%}.journey-station:nth-of-type(6){left:84%;top:72%}
-.journey-station-platform{position:absolute;left:50%;top:52%;width:112px;height:76px;transform:translate(-50%,-50%) translateZ(0);border:1px solid rgba(208,223,0,.55);background:linear-gradient(145deg,rgba(208,223,0,.16),rgba(7,11,7,.95));box-shadow:0 14px 0 #10160b,0 16px 28px rgba(0,0,0,.55),0 0 22px rgba(208,223,0,.12);transition:all .35s cubic-bezier(.2,.8,.2,1)}
-.journey-station-platform:before{content:"";position:absolute;inset:9px;border:1px solid rgba(208,223,0,.25);background:linear-gradient(135deg,rgba(208,223,0,.08),transparent)}
-.journey-station-platform:after{content:"";position:absolute;left:50%;top:50%;width:27px;height:27px;transform:translate(-50%,-50%);border:1px solid var(--ja);background:rgba(208,223,0,.16);box-shadow:0 0 18px rgba(208,223,0,.45)}
-.journey-station-tower{position:absolute;left:50%;top:13%;width:35px;height:49px;transform:translate(-50%,-100%) translateZ(34px);background:linear-gradient(90deg,#141d11,#26351a 48%,#0a0e09);border:1px solid rgba(208,223,0,.4);box-shadow:9px 8px 0 #090d08,0 0 18px rgba(208,223,0,.12);transition:transform .35s}
-.journey-station-tower:before{content:"";position:absolute;left:6px;right:6px;top:7px;height:4px;background:var(--ja);box-shadow:0 0 12px var(--ja)}
-.journey-station-tower:after{content:"";position:absolute;left:7px;right:7px;top:19px;height:19px;border:1px solid rgba(208,223,0,.3);background:repeating-linear-gradient(180deg,rgba(208,223,0,.28) 0 2px,transparent 2px 6px)}
-.journey-station-code{position:absolute;left:50%;top:50%;z-index:2;transform:translate(-50%,-50%) rotateZ(35deg) rotateX(-59deg) translateY(-62px);color:var(--ja);font:800 10px monospace;letter-spacing:1.5px;text-shadow:0 0 12px rgba(208,223,0,.5);white-space:nowrap}
-.journey-station-name{position:absolute;left:50%;top:100%;z-index:6;transform:translate(-50%,8px) rotateZ(35deg) rotateX(-59deg);width:180px;color:rgba(255,255,255,.82);font-size:10px;font-weight:800;letter-spacing:1px;text-align:center;text-shadow:0 2px 8px #000;white-space:nowrap}
-.journey-station:hover .journey-station-platform,.journey-station[aria-pressed=true] .journey-station-platform{border-color:var(--ja);background:linear-gradient(145deg,rgba(208,223,0,.3),rgba(7,11,7,.98));box-shadow:0 17px 0 #18210b,0 20px 36px rgba(0,0,0,.62),0 0 34px rgba(208,223,0,.3);transform:translate(-50%,-50%) translateZ(13px) scale(1.08)}
-.journey-station:hover .journey-station-tower,.journey-station[aria-pressed=true] .journey-station-tower{transform:translate(-50%,-100%) translateZ(48px) scale(1.08)}
-.journey-station[aria-pressed=true] .journey-station-code{color:#fff}
-.journey-core{position:absolute;left:50%;top:50%;z-index:5;width:170px;height:140px;transform:translate(-50%,-50%) translateZ(24px);pointer-events:none}
-.journey-core-base{position:absolute;left:50%;top:55%;width:142px;height:92px;transform:translate(-50%,-50%);border:1px solid var(--ja);background:linear-gradient(145deg,rgba(208,223,0,.25),rgba(8,13,8,.98));box-shadow:0 18px 0 #141c0b,0 24px 38px rgba(0,0,0,.6),0 0 35px rgba(208,223,0,.2)}
-.journey-core-base:before{content:"";position:absolute;inset:12px;border:1px solid rgba(208,223,0,.5);background:linear-gradient(135deg,rgba(208,223,0,.25),transparent)}
-.journey-core-base:after{content:"";position:absolute;left:50%;top:50%;width:35px;height:35px;transform:translate(-50%,-50%);background:var(--ja);box-shadow:0 0 28px var(--ja)}
-.journey-core-label{position:absolute;left:50%;top:3%;transform:translateX(-50%) rotateZ(35deg) rotateX(-59deg);color:var(--ja);font:800 10px monospace;letter-spacing:2px;white-space:nowrap;text-shadow:0 0 12px rgba(208,223,0,.6)}
-.journey-core-ring{position:absolute;left:50%;top:55%;width:185px;height:120px;transform:translate(-50%,-50%) rotateX(65deg);border:1px solid rgba(208,223,0,.4);border-radius:50%;box-shadow:0 0 25px rgba(208,223,0,.12);animation:jCorePulse 3s ease-in-out infinite}
-.journey-detail{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;margin-top:18px;padding:24px 28px;border:1px solid rgba(208,223,0,.18);background:linear-gradient(110deg,rgba(208,223,0,.07),rgba(255,255,255,.018) 50%,rgba(0,0,0,.2));box-shadow:0 18px 50px rgba(0,0,0,.25)}
+.journey-subtitle{max-width:365px;margin:0 0 5px;color:rgba(255,255,255,.58);font-size:13px;line-height:1.8;text-align:right}
+.journey-universe{position:relative;height:clamp(470px,55vw,700px);overflow:hidden;border:1px solid rgba(208,223,0,.15);background:#080b09;box-shadow:0 30px 90px rgba(0,0,0,.45),inset 0 1px rgba(255,255,255,.04)}
+.journey-universe:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(5,7,5,.1),transparent 35%,rgba(5,7,5,.3))}
+.journey-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;outline:0}
+.journey-hud{position:absolute;z-index:3;top:20px;left:22px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.55);font:800 9px Inter,sans-serif;letter-spacing:2px;pointer-events:none}
+.journey-hud:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ja);box-shadow:0 0 12px var(--ja)}
+.journey-fps{position:absolute;z-index:3;top:17px;right:22px;color:rgba(255,255,255,.38);font:10px monospace;letter-spacing:1px;pointer-events:none}
+.journey-hint{position:absolute;z-index:3;left:22px;bottom:18px;color:rgba(255,255,255,.42);font:9px Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;pointer-events:none}
+.journey-detail{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;margin-top:16px;padding:23px 27px;border:1px solid rgba(208,223,0,.18);background:linear-gradient(110deg,rgba(208,223,0,.07),rgba(255,255,255,.018) 52%,rgba(0,0,0,.18));box-shadow:0 18px 50px rgba(0,0,0,.25)}
 .journey-detail-top{margin:0 0 9px;color:var(--ja);font:800 10px monospace;letter-spacing:2px}
 .journey-detail h3{margin:0 0 8px;color:#fff;font-size:clamp(23px,3vw,34px);letter-spacing:-1.3px}
 .journey-detail-copy{max-width:760px;margin:0;color:rgba(255,255,255,.62);font-size:13px;line-height:1.75}
 .journey-detail-lists{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .journey-detail-point{padding:7px 10px;border:1px solid rgba(208,223,0,.14);background:rgba(255,255,255,.025);color:rgba(255,255,255,.76);font-size:10px}
 .journey-detail-point:before{content:"↗";margin-right:7px;color:var(--ja)}
-.journey-detail-footer{display:flex;align-items:center;gap:12px;justify-content:flex-end}
-.journey-footer-link{display:none}
+.journey-detail-footer{display:flex;align-items:center;justify-content:flex-end;gap:12px}
 .journey-controls{display:flex;align-items:center;gap:9px}
 .journey-step-count{color:rgba(255,255,255,.5);font:10px monospace;white-space:nowrap}
-.journey-nav-btn{padding:10px 13px;border:1px solid rgba(208,223,0,.35);background:transparent;color:#fff;font:600 10px 'Inter',sans-serif;cursor:pointer;transition:all .25s}
+.journey-nav-btn{padding:10px 13px;border:1px solid rgba(208,223,0,.35);background:transparent;color:#fff;font:600 10px Inter,sans-serif;cursor:pointer;transition:all .25s}
 .journey-nav-btn:hover:not(:disabled){border-color:var(--ja);color:var(--ja);box-shadow:0 0 18px rgba(208,223,0,.12)}
 .journey-nav-btn.next{background:var(--ja);border-color:var(--ja);color:#101207}
 .journey-nav-btn:disabled{opacity:.25;cursor:not-allowed}
-@keyframes jCircuitFlow{to{stroke-dashoffset:-140}}
-@keyframes jCorePulse{0%,100%{opacity:.45;scale:.94}50%{opacity:1;scale:1.06}}
-@media(max-width:1000px){.journey-world{transform:translate(-50%,-50%) scale(.82)}.journey-scene-shell{min-height:590px}.journey-detail{grid-template-columns:1fr}.journey-detail-footer{justify-content:space-between}}
-@media(max-width:700px){.journey-section{padding:58px 12px 48px}.journey-heading-wrap{display:block;margin-bottom:18px}.journey-subtitle{margin-top:14px;text-align:left;font-size:12px}.journey-scene-shell{min-height:490px}.journey-world{width:900px;height:570px;transform:translate(-50%,-50%) scale(.53)}.journey-scene-meta{top:15px;left:15px;font-size:8px}.journey-scene-status{top:15px;right:15px;font-size:8px}.journey-detail{padding:19px 16px;gap:16px}.journey-detail h3{font-size:25px}.journey-detail-copy{font-size:12px}.journey-detail-point{font-size:9px;padding:6px 8px}.journey-detail-footer{flex-wrap:wrap}.journey-nav-btn{padding:8px 10px;font-size:9px}}
-@media(prefers-reduced-motion:reduce){.journey-circuit path,.journey-core-ring{animation:none!important}.journey-station,.journey-station-platform,.journey-station-tower{transition:none!important}}
+@media(max-width:900px){.journey-detail{grid-template-columns:1fr}.journey-detail-footer{justify-content:flex-start}.journey-universe{height:590px}}
+@media(max-width:620px){.journey-section{padding:58px 12px 46px}.journey-heading-wrap{display:block;margin-bottom:18px}.journey-subtitle{margin-top:14px;text-align:left;font-size:12px}.journey-universe{height:470px}.journey-hud{top:14px;left:14px;font-size:8px}.journey-fps{top:13px;right:14px;font-size:8px}.journey-hint{left:14px;bottom:12px;font-size:8px}.journey-detail{padding:19px 16px;gap:16px}.journey-detail h3{font-size:25px}.journey-detail-copy{font-size:12px}.journey-detail-point{font-size:9px;padding:6px 8px}.journey-detail-footer{flex-wrap:wrap}.journey-nav-btn{padding:8px 10px;font-size:9px}}
+@media(prefers-reduced-motion:reduce){.journey-universe *{scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
@@ -495,31 +469,17 @@
 
     <section class="journey-section" id="journey-section">
 <div class="journey-inner">
-<header class="journey-heading-wrap"><div><p class="journey-kicker">THE PROCESS / THE PROGRESS</p><h2 class="journey-heading">MY <span>JOURNEY</span></h2></div><p class="journey-subtitle">Explore the milestones that shaped my web development skills. Select a station to open each chapter.</p></header>
-<div class="journey-scene-shell">
-<div class="journey-scene-meta">INTERACTIVE DEVELOPMENT MAP</div><div class="journey-scene-status">WORLD / 001 — ONLINE</div>
-<div class="journey-world"><div class="journey-world-plane">
-<div class="journey-floor"></div>
-<svg class="journey-circuit" viewBox="0 0 1000 650" preserveAspectRatio="none" aria-hidden="true">
-<path d="M500 325 L170 150 L170 150 M500 325 L500 78 M500 325 L820 182 M500 325 L180 495 M500 325 L510 545 M500 325 L835 470"/>
-<path d="M170 150 L310 150 L500 325 M500 78 L640 78 L500 325 M820 182 L690 182 L500 325 M180 495 L330 495 L500 325 M510 545 L650 545 L500 325 M835 470 L700 470 L500 325"/>
-</svg>
-<button class="journey-station" type="button" data-station="0" aria-pressed="true" aria-label="Open HTML and CSS Fundamentals"><span class="journey-station-platform"></span><span class="journey-station-tower"></span><span class="journey-station-code">01 / CODE</span><span class="journey-station-name">HTML &amp; CSS</span></button>
-<button class="journey-station" type="button" data-station="1" aria-pressed="false" aria-label="Open Bootstrap and JavaScript"><span class="journey-station-platform"></span><span class="journey-station-tower"></span><span class="journey-station-code">02 / BUILD</span><span class="journey-station-name">BOOTSTRAP &amp; JS</span></button>
-<button class="journey-station" type="button" data-station="2" aria-pressed="false" aria-label="Open WordPress and Elementor Pro"><span class="journey-station-platform"></span><span class="journey-station-tower"></span><span class="journey-station-code">03 / CMS</span><span class="journey-station-name">WORDPRESS</span></button>
-<button class="journey-station" type="button" data-station="3" aria-pressed="false" aria-label="Open GoHighLevel Website Development"><span class="journey-station-platform"></span><span class="journey-station-tower"></span><span class="journey-station-code">04 / WEB</span><span class="journey-station-name">GOHIGHLEVEL</span></button>
-<button class="journey-station" type="button" data-station="4" aria-pressed="false" aria-label="Open GHL Forms and Automation"><span class="journey-station-platform"></span><span class="journey-station-tower"></span><span class="journey-station-code">05 / FLOW</span><span class="journey-station-name">GHL AUTOMATION</span></button>
-<button class="journey-station" type="button" data-station="5" aria-pressed="false" aria-label="Open Testing and Quality Assurance"><span class="journey-station-platform"></span><span class="journey-station-tower"></span><span class="journey-station-code">06 / QA</span><span class="journey-station-name">QUALITY TESTING</span></button>
-<div class="journey-core"><span class="journey-core-label">IBRAHIM / WEB DEV</span><span class="journey-core-ring"></span><span class="journey-core-base"></span></div>
-</div></div></div>
+<header class="journey-heading-wrap"><div><p class="journey-kicker">THE PROCESS / THE PROGRESS</p><h2 class="journey-heading">MY <span>JOURNEY</span></h2></div><p class="journey-subtitle">A 3D map of the tools, platforms and practical skills that shaped my web development journey.</p></header>
+<div class="journey-universe" id="journey-universe"><canvas class="journey-canvas" id="journey-canvas" aria-label="Interactive three-dimensional map of six web development milestones"></canvas><div class="journey-hud">INTERACTIVE DEVELOPMENT WORLD</div><div class="journey-fps">3D / REAL-TIME</div><div class="journey-hint">MOVE TO EXPLORE &nbsp;·&nbsp; CLICK A STATION TO OPEN</div></div>
 <div class="journey-detail" id="journey-detail" aria-live="polite"><div><div class="journey-detail-top" id="journey-stage">CHAPTER 01 / 06</div><h3 id="journey-detail-title">HTML &amp; CSS Fundamentals</h3><p class="journey-detail-copy" id="journey-detail-copy">Started my web development journey with VS Code, learning to build basic websites and page layouts.</p><div class="journey-detail-lists" id="journey-detail-lists"></div></div><div class="journey-detail-footer"><div class="journey-controls"><button class="journey-nav-btn" id="journey-prev" type="button" disabled>← BACK</button><span class="journey-step-count" id="journey-count">01 / 06</span><button class="journey-nav-btn next" id="journey-next" type="button">NEXT CHAPTER →</button></div></div></div>
 </div></section>
   </main>
 
 
 
-  <script>
-    const journeyItems=[
+  <script type="module">
+    import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js";
+    const items=[
       {title:"HTML & CSS Fundamentals",copy:"Started my web development journey with VS Code, learning to build basic websites and page layouts.",points:["HTML structure and CSS styling","Basic website layouts","Element positioning and design","Demo Website 01 – Reyes"]},
       {title:"Bootstrap & JavaScript",copy:"Moved on to responsive website development with Bootstrap and the fundamentals of JavaScript.",points:["Bootstrap framework and grid system","Responsive, mobile-friendly layouts","Pre-built components","JavaScript basics"]},
       {title:"WordPress & Elementor Pro",copy:"Explored WordPress website development and page-building tools through practical projects.",points:["WordPress website development","Elementor and Elementor Pro","Plugin integration and setup","Headers, footers and responsive pages"]},
@@ -527,27 +487,107 @@
       {title:"GHL Forms & Automation",copy:"Configured forms and automated workflows using contact details, selected options and conditional logic.",points:["Forms and workflow configuration","Conditional and If/Else logic","Email and notification actions","Workflow testing and publishing"]},
       {title:"Testing & Quality Assurance",copy:"Tested websites, forms and workflows to confirm that layouts and functionality work as expected.",points:["Responsive layout checks","CSS effects and element functionality","Form submission testing","Workflow checks and adjustments"]}
     ];
-    const stations=[...document.querySelectorAll(".journey-station")];
-    let activeJourney=0;
-    function selectJourney(index){
-      activeJourney=Math.max(0,Math.min(journeyItems.length-1,index));
-      const item=journeyItems[activeJourney];
-      stations.forEach((station,i)=>station.setAttribute("aria-pressed",String(i===activeJourney)));
-      document.getElementById("journey-stage").textContent="CHAPTER "+String(activeJourney+1).padStart(2,"0")+" / 06";
-      document.getElementById("journey-count").textContent=String(activeJourney+1).padStart(2,"0")+" / 06";
-      const detail=document.getElementById("journey-detail");
-      detail.classList.remove("journey-detail-in");void detail.offsetWidth;detail.classList.add("journey-detail-in");
-      document.getElementById("journey-detail-title").textContent=item.title;
-      document.getElementById("journey-detail-copy").textContent=item.copy;
-      const list=document.getElementById("journey-detail-lists");
-      list.replaceChildren(...item.points.map(point=>{const el=document.createElement("span");el.className="journey-detail-point";el.textContent=point;return el}));
-      document.getElementById("journey-prev").disabled=activeJourney===0;
-      document.getElementById("journey-next").disabled=activeJourney===journeyItems.length-1;
+    const host=document.getElementById("journey-universe"),canvas=document.getElementById("journey-canvas");
+    const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+    renderer.setSize(host.clientWidth,host.clientHeight,false);
+    renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+    renderer.outputColorSpace=THREE.SRGBColorSpace;
+    renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.35;
+    const scene=new THREE.Scene();scene.background=new THREE.Color(0x080b09);scene.fog=new THREE.Fog(0x080b09,22,48);
+    const camera=new THREE.PerspectiveCamera(34,host.clientWidth/host.clientHeight,.1,100);
+    camera.position.set(13,17,18);camera.lookAt(0,0,0);
+    scene.add(new THREE.HemisphereLight(0xb8c7b0,0x10140c,2.1));
+    const key=new THREE.DirectionalLight(0xe7f2c7,3.2);key.position.set(-8,15,9);key.castShadow=true;key.shadow.mapSize.set(2048,2048);scene.add(key);
+    const limeLight=new THREE.PointLight(0xd0df00,28,22);limeLight.position.set(0,3,0);scene.add(limeLight);
+    const cyanLight=new THREE.PointLight(0x8fffe5,12,18);cyanLight.position.set(-8,3,-6);scene.add(cyanLight);
+    const lime=0xd0df00, dark=0x11170e, metal=0x283027;
+    const mat=(color,roughness=.55,metalness=.35,emissive=0,ei=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness,emissive,emissiveIntensity:ei});
+    const floorMat=mat(0x0b100c,.88,.12), edgeMat=mat(lime,.32,.45,lime,.32), bodyMat=mat(0x111812,.38,.72), screenMat=mat(0x17251a,.25,.3,0x9dbb34,.35), whiteMat=mat(0xcbd3c2,.48,.28);
+    const floor=new THREE.Mesh(new THREE.PlaneGeometry(34,27),floorMat);floor.rotation.x=-Math.PI/2;floor.position.y=-.08;floor.receiveShadow=true;scene.add(floor);
+    const grid=new THREE.GridHelper(34,34,0x52602a,0x273323);grid.position.y=-.055;grid.material.transparent=true;grid.material.opacity=.48;scene.add(grid);
+    const world=new THREE.Group();scene.add(world);
+    const stations=[
+      {p:[-8,0,-5],type:"code"},{p:[0,0,-8],type:"devices"},{p:[8,0,-5],type:"wordpress"},
+      {p:[-8,0,5],type:"ghl"},{p:[0,0,8],type:"flow"},{p:[8,0,5],type:"qa"}
+    ];
+    const stationGroups=[];
+    function box(parent,w,h,d,material,x,y,z){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;parent.add(m);return m}
+    function cylinder(parent,r1,r2,h,material,x,y,z,segments=32){const m=new THREE.Mesh(new THREE.CylinderGeometry(r1,r2,h,segments),material);m.position.set(x,y,z);m.castShadow=true;parent.add(m);return m}
+    function line(points,material,r=.025){const curve=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p)));const mesh=new THREE.Mesh(new THREE.TubeGeometry(curve,50,r,6,false),material);world.add(mesh);return mesh}
+    const wireMat=new THREE.MeshStandardMaterial({color:lime,emissive:lime,emissiveIntensity:1.6,roughness:.3});
+    // Connected illuminated pathways on the world floor
+    stations.forEach(s=>{const [x,,z]=s.p;line([[0,.035,0],[x*.42,.035,z*.08],[x*.42,.035,z*.55],[x,.035,z]],wireMat,.018)});
+    // central processing hub
+    const hub=new THREE.Group();hub.position.set(0,0,0);world.add(hub);
+    cylinder(hub,1.45,1.65,.34,bodyMat,0,.16,0,6);
+    const hubTop=box(hub,1.8,.12,1.8,edgeMat,0,.42,0);hubTop.rotation.y=Math.PI/4;
+    box(hub,1.15,.16,1.15,mat(0xe5f2bb,.22,.4,0xd0df00,.8),0,.56,0);
+    const hubCore=cylinder(hub,.25,.25,.34,wireMat,0,.78,0,6);
+    const hubRing=new THREE.Mesh(new THREE.TorusGeometry(1.12,.018,8,80),wireMat);hubRing.rotation.x=Math.PI/2;hubRing.position.y=.38;hub.add(hubRing);
+    // stations: detailed physical objects rather than CSS mockups
+    function buildStation(type,g){
+      const base=cylinder(g,1.12,1.28,.28,bodyMat,0,.14,0,6);base.rotation.y=Math.PI/6;
+      const plate=box(g,1.75,.07,1.55,edgeMat,0,.31,0);plate.rotation.y=Math.PI/6;
+      box(g,1.52,.08,1.32,mat(0x111910,.5,.5),0,.39,0).rotation.y=Math.PI/6;
+      if(type==="code"){
+        box(g,1.22,.82,.09,bodyMat,0,1.0,-.24);
+        box(g,1.08,.65,.025,screenMat,0,1.02,-.18);
+        for(let i=0;i<5;i++)box(g,.48-i*.025,.025,.018, i%2?whiteMat:edgeMat,-.2,1.23-i*.105,-.15);
+        box(g,.16,.08,.55,metal===0?bodyMat:mat(metal),0,.55,.1);
+        box(g,.65,.06,.42,bodyMat,0,.48,.1);
+      }else if(type==="devices"){
+        // three distinct responsive device screens
+        const device=(x,y,z,w,h)=>{box(g,w,h,.08,bodyMat,x,y,z);box(g,w-.11,h-.13,.025,screenMat,x,y,z+.052);box(g,w*.55,.018,.012,edgeMat,x,y+h*.25,z+.07)};
+        device(-.58,.92,-.1,.56,.72);device(.05,.78,-.1,.78,.95);device(.72,.65,-.1,.36,.7);
+      }else if(type==="wordpress"){
+        // modular CMS blocks and a recognizable W medallion
+        box(g,1.05,.82,.12,bodyMat,0,.94,-.18);
+        box(g,.91,.66,.025,screenMat,0,.96,-.105);
+        cylinder(g,.22,.22,.055,whiteMat,0,1.05,-.06,48);
+        const wmark=box(g,.2,.025,.025,edgeMat,0,1.06,-.025);wmark.rotation.z=-.35;
+        for(let i=0;i<3;i++)box(g,.18,.16,.13,metal===0?bodyMat:mat(metal),-.42+i*.42,.59,.22);
+      }else if(type==="ghl"){
+        // website-builder/server rack
+        for(let i=0;i<3;i++){box(g,.34,1.15,.48,bodyMat,-.48+i*.48,.95,-.12);for(let j=0;j<5;j++)box(g,.19,.025,.018,edgeMat,-.48+i*.48,.55+j*.16,.14)}
+        box(g,1.35,.08,.72,metal===0?bodyMat:mat(metal),0,1.58,-.12);
+      }else if(type==="flow"){
+        // workflow machine: nodes linked by glowing pipes
+        const nodeMat=mat(0x1b2517,.3,.5,lime,.25);
+        const pts=[[-.55,.8,0],[0,1.18,0],[.55,.8,0],[0,.55,.36]];
+        pts.forEach(([x,y,z],i)=>{box(g,.34,.28,.3,i===1?edgeMat:nodeMat,x,y,z);cylinder(g,.07,.07,.035,wireMat,x,y+.17,z,16)});
+        lineLocal(g,[pts[0],pts[1],pts[2]],wireMat,.025);
+        lineLocal(g,[pts[1],pts[3]],wireMat,.025);
+      }else if(type==="qa"){
+        // inspection console with checklist and test gauges
+        box(g,1.18,.9,.12,bodyMat,0,.92,-.16);
+        box(g,1.02,.72,.025,screenMat,0,.94,-.08);
+        for(let i=0;i<4;i++){box(g,.1,.1,.03,edgeMat,-.35,1.18-i*.15,-.045);box(g,.48,.025,.02,whiteMat,.08,1.18-i*.15,-.045)}
+        cylinder(g,.22,.22,.08,wireMat,.65,.55,.1,32);
+      }
+      // glowing vertical beacon and floating chapter marker
+      cylinder(g,.035,.035,.48,wireMat,0,1.9,0,12);
+      const orb=new THREE.Mesh(new THREE.SphereGeometry(.105,16,12),new THREE.MeshBasicMaterial({color:0xd0df00}));orb.position.set(0,2.18,0);g.add(orb);
+      const halo=new THREE.Mesh(new THREE.TorusGeometry(.3,.012,6,40),wireMat);halo.rotation.x=Math.PI/2;halo.position.y=2.19;g.add(halo);
+      g.userData.orb=orb;g.userData.halo=halo;
     }
-    stations.forEach((station,index)=>station.addEventListener("click",()=>selectJourney(index)));
-    document.getElementById("journey-prev").addEventListener("click",()=>selectJourney(activeJourney-1));
-    document.getElementById("journey-next").addEventListener("click",()=>selectJourney(activeJourney+1));
-    selectJourney(0);
+    function lineLocal(g,pts,material,r){const c=new THREE.CatmullRomCurve3(pts.map(p=>new THREE.Vector3(...p)));const m=new THREE.Mesh(new THREE.TubeGeometry(c,30,r,6,false),material);g.add(m)}
+    stations.forEach((s,i)=>{const g=new THREE.Group();g.position.set(...s.p);g.userData.index=i;buildStation(s.type,g);world.add(g);stationGroups.push(g)});
+    // subtle perimeter architecture gives the world scale and depth
+    for(let i=0;i<8;i++){const x=-12+i*3.4;box(world,.18,1.8,.18,bodyMat,x,.9,-10.5);box(world,.23,.05,.23,edgeMat,x,1.85,-10.5)}
+    const raycaster=new THREE.Raycaster(),pointer=new THREE.Vector2();let hovered=-1,active=0;
+    const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function select(i){active=Math.max(0,Math.min(5,i));stationGroups.forEach((g,n)=>{g.userData.selected=n===active;g.scale.setScalar(n===active?1.12:1)});const item=items[active];document.getElementById("journey-stage").textContent="CHAPTER "+String(active+1).padStart(2,"0")+" / 06";document.getElementById("journey-count").textContent=String(active+1).padStart(2,"0")+" / 06";document.getElementById("journey-detail-title").textContent=item.title;document.getElementById("journey-detail-copy").textContent=item.copy;document.getElementById("journey-detail-lists").replaceChildren(...item.points.map(p=>{const e=document.createElement("span");e.className="journey-detail-point";e.textContent=p;return e}));document.getElementById("journey-prev").disabled=active===0;document.getElementById("journey-next").disabled=active===5}
+    function pointerMove(e){const r=canvas.getBoundingClientRect();pointer.x=((e.clientX-r.left)/r.width)*2-1;pointer.y=-((e.clientY-r.top)/r.height)*2+1;raycaster.setFromCamera(pointer,camera);const hits=raycaster.intersectObjects(stationGroups,true);let idx=-1;for(const hit of hits){let o=hit.object;while(o&&o.userData.index===undefined)o=o.parent;if(o&&o.userData.index!==undefined){idx=o.userData.index;break}}hovered=idx;canvas.style.cursor=idx>=0?"pointer":"grab"}
+    canvas.addEventListener("pointermove",pointerMove);
+    canvas.addEventListener("click",()=>{raycaster.setFromCamera(pointer,camera);const hits=raycaster.intersectObjects(stationGroups,true);for(const hit of hits){let o=hit.object;while(o&&o.userData.index===undefined)o=o.parent;if(o&&o.userData.index!==undefined){select(o.userData.index);return}}});
+    document.getElementById("journey-prev").addEventListener("click",()=>select(active-1));
+    document.getElementById("journey-next").addEventListener("click",()=>select(active+1));
+    select(0);
+    let frame=0;
+    function animate(){requestAnimationFrame(animate);const t=performance.now()*.001;if(!reduce){world.rotation.y=Math.sin(t*.11)*.035;hub.rotation.y=t*.16;hubRing.rotation.z=t*.28;stationGroups.forEach((g,i)=>{g.position.y=Math.sin(t*1.1+i*.8)*.035;g.userData.orb.material.color.setHex(i===active||i===hovered?0xffffff:lime);g.userData.halo.scale.setScalar(i===active||i===hovered?1.35:1);});limeLight.intensity=25+Math.sin(t*1.7)*3;}renderer.render(scene,camera)}
+    animate();
+    const resize=new ResizeObserver(()=>{const w=host.clientWidth,h=host.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false);renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2))});resize.observe(host);
   </script>
 
   <script>
