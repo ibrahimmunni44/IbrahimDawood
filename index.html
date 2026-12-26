@@ -389,7 +389,17 @@
       color:#fff; background:#0b0c08;
       font-family:'Inter',sans-serif; font-size:16px;
     }
-    .journey-section::before,
+    .journey-section::before {
+      content:"";
+      position:absolute;
+      z-index:-1;
+      top:0;
+      bottom:0;
+      left:-64px;
+      width:calc(100% + 64px);
+      background:#0b0c08;
+      pointer-events:none;
+    }
     .journey-section::after { content:none; }
     .journey-inner{width:min(1450px,100%);margin:0 auto}
     .journey-heading-wrap{text-align:center;margin:0 auto 40px;max-width:850px}
