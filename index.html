@@ -389,49 +389,80 @@
     }
 
 
-    /* MY JOURNEY — premium skills showcase */
-    .journey-section{--journey-lime:#b7f52b;position:relative;isolation:isolate;overflow:hidden;padding:76px clamp(22px,5vw,82px) 58px;background:#050805;color:#fff;font:16px 'Inter',sans-serif}
-    .journey-section::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 88% 42%,rgba(51,116,21,.17),transparent 42%),radial-gradient(ellipse at 4% 4%,rgba(48,117,20,.13),transparent 34%),#050805}
-    .journey-section::after{content:"";position:absolute;z-index:-1;inset:0;opacity:.18;pointer-events:none;background:repeating-radial-gradient(ellipse at 100% 0%,transparent 0 52px,rgba(183,245,43,.23) 53px 54px,transparent 55px 75px);mask-image:linear-gradient(130deg,#000,transparent 52%)}
-    .journey-inner{width:min(1480px,100%);margin:0 auto}
+    /* MY JOURNEY — video-inspired split skills showcase, portfolio lime theme */
+    .journey-section{--journey-accent:#d0df00;position:relative;isolation:isolate;overflow:hidden;padding:76px clamp(20px,4.5vw,72px) 58px;background:#0b0c08;color:#fff;font:16px 'Inter',sans-serif}
+    .journey-section:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 85% 35%,rgba(208,223,0,.09),transparent 40%),radial-gradient(ellipse at 0 100%,rgba(208,223,0,.055),transparent 38%)}
+    .journey-inner{width:min(1500px,100%);margin:0 auto}
     .journey-heading-wrap{text-align:center;margin:0 auto 38px}
-    .journey-kicker{display:inline-flex;align-items:center;gap:14px;margin:0 0 18px;color:var(--journey-lime);font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase}
-    .journey-kicker:before,.journey-kicker:after{content:"";width:clamp(30px,7vw,100px);height:2px;background:linear-gradient(90deg,transparent,var(--journey-lime))}
+    .journey-kicker{display:inline-flex;align-items:center;gap:14px;margin:0 0 17px;color:var(--journey-accent);font-size:11px;font-weight:800;letter-spacing:2.8px;text-transform:uppercase}
+    .journey-kicker:before,.journey-kicker:after{content:"";width:clamp(28px,6vw,86px);height:2px;background:linear-gradient(90deg,transparent,var(--journey-accent))}
     .journey-kicker:after{transform:scaleX(-1)}
-    .journey-heading{margin:0;color:#f7f9f3;font-size:clamp(42px,5.2vw,70px);line-height:1;letter-spacing:-3px;font-weight:800}
-    .journey-heading span{color:var(--journey-lime)}
-    .journey-subtitle{margin:15px 0 0;color:rgba(255,255,255,.68);font-size:clamp(15px,1.7vw,21px);font-weight:500}
-    .journey-stage{display:grid;grid-template-columns:minmax(260px,.72fr) minmax(0,2fr);gap:24px;align-items:stretch}
-    .journey-tabs{display:flex;flex-direction:column;gap:12px}
-    .journey-tab{display:grid;grid-template-columns:46px 1fr 18px;align-items:center;gap:14px;min-height:82px;width:100%;padding:13px 17px;border:1px solid rgba(255,255,255,.12);border-radius:17px;background:linear-gradient(115deg,rgba(255,255,255,.075),rgba(255,255,255,.018));color:#f2f5ed;text-align:left;cursor:pointer;font:600 15px/1.35 'Inter',sans-serif;transition:transform .22s,border-color .22s,background .22s,box-shadow .22s}
-    .journey-tab:hover{transform:translateX(4px);border-color:rgba(183,245,43,.55);background:rgba(183,245,43,.07)}
-    .journey-tab[aria-selected=true]{border:1.5px solid var(--journey-lime);background:linear-gradient(110deg,rgba(96,145,26,.22),rgba(14,23,10,.94));box-shadow:0 0 24px rgba(128,208,32,.16),inset 0 0 18px rgba(183,245,43,.05)}
-    .journey-tab-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;color:var(--journey-lime);background:rgba(183,245,43,.1);font-size:22px;font-weight:800}
-    .journey-tab-arrow{color:rgba(255,255,255,.65);font-size:24px;text-align:right}
-    .journey-tab[aria-selected=true] .journey-tab-arrow{color:var(--journey-lime)}
-    .journey-workspace{position:relative;min-width:0;min-height:570px;overflow:hidden;isolation:isolate;border:1px solid rgba(188,222,174,.32);border-radius:25px;background:linear-gradient(105deg,#0b100a 0%,rgba(7,12,8,.97) 43%,rgba(6,10,7,.28) 100%);box-shadow:0 24px 75px rgba(0,0,0,.4),inset 0 1px rgba(255,255,255,.09)}
-    .journey-workspace:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#080d08 0%,rgba(8,13,8,.96) 37%,rgba(8,13,8,.12) 78%),radial-gradient(ellipse at 82% 60%,rgba(117,192,38,.16),transparent 50%)}
-    #journey-three{position:absolute;z-index:0;top:0;right:0;width:67%;height:100%;display:block;opacity:.97}
-    .journey-detail{position:relative;z-index:2;width:53%;max-width:620px;padding:48px 0 42px 42px;pointer-events:none}
-    .journey-detail-eyebrow{display:flex;align-items:center;gap:9px;margin:0 0 17px;color:var(--journey-lime);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
-    .journey-detail-eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--journey-lime);box-shadow:0 0 13px var(--journey-lime)}
-    .journey-detail h3{margin:0 0 18px;color:#fff;font-size:clamp(30px,3.2vw,47px);line-height:1.08;letter-spacing:-1.8px;font-weight:800}
-    .journey-detail-copy{max-width:470px;margin:0;color:rgba(255,255,255,.75);font-size:15px;line-height:1.8}
-    .journey-chip-list{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0 24px}
-    .journey-chip{padding:9px 13px;border:1px solid rgba(255,255,255,.15);border-radius:999px;background:rgba(255,255,255,.055);color:#f0f4e9;font-size:12px;font-weight:650;white-space:nowrap}
-    .journey-checks{display:grid;gap:11px;margin:0;padding:0;list-style:none}
-    .journey-checks li{display:flex;align-items:center;gap:11px;color:rgba(255,255,255,.83);font-size:13px;line-height:1.4}
-    .journey-checks li:before{content:"✓";display:grid;place-items:center;flex:0 0 19px;width:19px;height:19px;border-radius:50%;background:rgba(183,245,43,.14);color:var(--journey-lime);font-size:12px;font-weight:800}
-    .journey-cta{display:inline-flex;align-items:center;gap:13px;margin-top:28px;padding:13px 22px;border:1px solid var(--journey-lime);border-radius:999px;background:rgba(95,145,25,.15);color:var(--journey-lime);font-size:14px;font-weight:750;text-decoration:none;box-shadow:0 0 22px rgba(183,245,43,.12);pointer-events:auto;transition:background .2s,transform .2s}
-    .journey-cta:hover{transform:translateY(-2px);background:rgba(95,145,25,.28)}
-    .journey-bottom-strip{display:grid;grid-template-columns:repeat(4,1fr);margin-top:22px;border:1px solid rgba(183,245,43,.18);border-radius:22px;background:linear-gradient(100deg,rgba(183,245,43,.055),rgba(255,255,255,.018));overflow:hidden}
-    .journey-value{display:flex;align-items:center;justify-content:center;gap:14px;min-height:88px;padding:15px;border-right:1px solid rgba(183,245,43,.14)}
-    .journey-value:last-child{border-right:0}
-    .journey-value-icon{color:var(--journey-lime);font-size:27px;font-weight:800}
-    .journey-value strong{display:block;color:#fff;font-size:14px;font-weight:750}
-    .journey-value small{display:block;margin-top:5px;color:rgba(255,255,255,.57);font-size:11px}
-    @media(max-width:1000px){.journey-stage{grid-template-columns:1fr}.journey-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.journey-tab{min-height:68px}.journey-workspace{min-height:540px}.journey-detail{width:57%;padding:38px 0 35px 32px}#journey-three{width:68%}}
-    @media(max-width:600px){.journey-section{padding:58px 15px 35px}.journey-heading{font-size:42px;letter-spacing:-2px}.journey-heading-wrap{margin-bottom:27px}.journey-tabs{grid-template-columns:1fr;gap:8px}.journey-tab{min-height:58px;padding:9px 13px;grid-template-columns:38px 1fr 16px;font-size:13px}.journey-tab-icon{width:35px;height:35px;font-size:19px}.journey-workspace{min-height:680px;border-radius:19px}#journey-three{top:auto;bottom:0;width:100%;height:52%;opacity:.92}.journey-workspace:before{background:linear-gradient(180deg,#080d08 0%,rgba(8,13,8,.98) 48%,rgba(8,13,8,.08) 100%)}.journey-detail{width:100%;max-width:none;padding:29px 22px 280px}.journey-detail h3{font-size:34px}.journey-detail-copy{font-size:14px}.journey-chip-list{gap:7px;margin:19px 0}.journey-chip{font-size:11px;padding:8px 10px}.journey-checks li{font-size:12px}.journey-cta{margin-top:21px}.journey-bottom-strip{grid-template-columns:repeat(2,1fr);border-radius:15px}.journey-value{justify-content:flex-start;min-height:72px;padding:10px;gap:9px}.journey-value:nth-child(2){border-right:0}.journey-value:nth-child(-n+2){border-bottom:1px solid rgba(183,245,43,.14)}.journey-value-icon{font-size:21px}.journey-value strong{font-size:11px}.journey-value small{font-size:9px}}
+    .journey-heading{margin:0;color:#fff;font-size:clamp(40px,5vw,68px);line-height:1;letter-spacing:-2.8px;font-weight:800}
+    .journey-heading span{color:var(--journey-accent)}
+    .journey-subtitle{margin:14px 0 0;color:rgba(255,255,255,.65);font-size:clamp(15px,1.6vw,20px);font-weight:500}
+    .journey-stage{display:grid;grid-template-columns:minmax(255px,.72fr) minmax(0,1.9fr);gap:20px;align-items:stretch}
+    .journey-tabs{display:flex;flex-direction:column;gap:10px}
+    .journey-tab{display:grid;grid-template-columns:44px minmax(0,1fr) 15px;align-items:center;gap:13px;width:100%;min-height:82px;padding:12px 14px;border:1px solid rgba(208,223,0,.16);border-radius:14px;background:linear-gradient(115deg,rgba(255,255,255,.055),rgba(255,255,255,.014));color:#f4f5ed;text-align:left;cursor:pointer;font:600 14px/1.35 'Inter',sans-serif;transition:border-color .2s,background .2s,transform .2s,box-shadow .2s}
+    .journey-tab:hover{border-color:rgba(208,223,0,.55);transform:translateX(3px)}
+    .journey-tab[aria-selected=true]{border-color:var(--journey-accent);background:linear-gradient(110deg,rgba(208,223,0,.15),rgba(255,255,255,.035));box-shadow:inset 3px 0 var(--journey-accent),0 0 24px rgba(208,223,0,.08)}
+    .journey-tab-icon{display:grid;place-items:center;width:42px;height:42px;border:1px solid rgba(208,223,0,.25);border-radius:11px;background:rgba(208,223,0,.08);color:var(--journey-accent);font-size:20px;font-weight:800}
+    .journey-tab-arrow{color:var(--journey-accent);font-size:22px;text-align:right}
+    .journey-tab-copy{display:block;min-width:0}
+    .journey-tab-copy strong{display:block;color:#fff;font-size:13px;font-weight:750}
+    .journey-tab-copy small{display:block;margin-top:5px;color:rgba(255,255,255,.57);font-size:10px;font-weight:450;line-height:1.45}
+    .journey-workspace{display:grid;grid-template-rows:minmax(245px,1fr) auto;min-width:0;min-height:570px;overflow:hidden;border:1px solid rgba(208,223,0,.24);border-radius:19px;background:linear-gradient(145deg,#11150d,#090b08 72%);box-shadow:0 20px 65px rgba(0,0,0,.32),inset 0 1px rgba(255,255,255,.06)}
+    .journey-visual{position:relative;display:grid;place-items:center;min-height:260px;padding:28px 30px;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,rgba(208,223,0,.11),transparent 55%),linear-gradient(135deg,rgba(255,255,255,.018),transparent 55%)}
+    .journey-visual:before{content:"";position:absolute;inset:0;opacity:.17;background-image:linear-gradient(rgba(208,223,0,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(208,223,0,.13) 1px,transparent 1px);background-size:38px 38px;mask-image:radial-gradient(ellipse,#000,transparent 76%)}
+    .journey-visual-label{position:absolute;top:22px;left:28px;color:var(--journey-accent);font-size:10px;font-weight:750;letter-spacing:2px;text-transform:uppercase}
+    .journey-diagram{position:relative;z-index:1;width:min(720px,100%);min-height:190px;display:flex;align-items:center;justify-content:center;gap:18px;color:#fff}
+    .j-window{width:min(340px,54%);padding:13px 15px;border:1px solid rgba(208,223,0,.65);border-radius:12px;background:rgba(12,17,9,.94);box-shadow:0 15px 45px rgba(0,0,0,.35)}
+    .j-window-bar{display:flex;align-items:center;gap:6px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.65);font-size:10px}
+    .j-dot{width:7px;height:7px;border-radius:50%;background:#d0df00}.j-dot:nth-child(2){opacity:.65}.j-dot:nth-child(3){opacity:.35}
+    .j-code-lines{display:grid;gap:11px;padding:15px 0 4px;font:12px/1.2 monospace;color:#e7edcf}
+    .j-code-lines span{color:var(--journey-accent)}
+    .j-arrow{color:var(--journey-accent);font-size:30px;font-weight:300}
+    .j-preview{width:min(230px,36%);padding:12px;border:1px solid rgba(208,223,0,.5);border-radius:12px;background:#172012}
+    .j-preview-top{padding:7px;border-radius:5px;background:rgba(208,223,0,.15);color:#e9f0c9;text-align:center;font-size:9px}
+    .j-preview-hero{margin-top:9px;padding:17px 8px;border-radius:6px;background:linear-gradient(120deg,#45510b,#a2b900);color:#101207;text-align:center;font-size:13px;font-weight:850}
+    .j-preview-line{height:6px;margin:8px 6px;border-radius:8px;background:rgba(255,255,255,.2)}
+    .j-preview-button{width:64px;margin:10px auto 1px;padding:6px;border-radius:20px;background:var(--journey-accent);color:#101207;text-align:center;font-size:8px;font-weight:800}
+    .j-devices{display:flex;align-items:end;justify-content:center;gap:24px;width:100%}
+    .j-device{position:relative;display:flex;flex-direction:column;justify-content:center;gap:9px;padding:17px 13px;border:2px solid var(--journey-accent);border-radius:13px;background:linear-gradient(145deg,#172111,#0b1009);box-shadow:0 0 25px rgba(208,223,0,.1)}
+    .j-device.desktop{width:44%;height:150px;border-radius:9px}.j-device.tablet{width:17%;height:126px}.j-device.mobile{width:12%;height:105px;border-radius:13px}
+    .j-device span{display:block;height:17px;border-radius:3px;background:rgba(208,223,0,.18)}.j-device span:first-child{background:rgba(208,223,0,.5)}
+    .j-device-label{position:absolute;bottom:-23px;left:0;right:0;color:rgba(255,255,255,.65);text-align:center;font-size:9px;letter-spacing:1px}
+    .j-builder{display:grid;grid-template-columns:105px 1fr;gap:10px;width:min(570px,100%);padding:13px;border:1px solid rgba(208,223,0,.5);border-radius:12px;background:#10170d}
+    .j-widgets{display:grid;gap:7px}.j-widgets b{padding:8px 5px;border-radius:5px;background:#26351a;color:#dce8b4;text-align:center;font-size:9px;font-weight:600}
+    .j-page{padding:10px;border:1px solid rgba(208,223,0,.3);border-radius:7px;background:#172312}
+    .j-page-banner{padding:17px 8px;border-radius:5px;background:linear-gradient(110deg,#647a0b,#c0d52a);color:#101207;text-align:center;font-size:15px;font-weight:850}
+    .j-page-blocks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.j-page-blocks span{height:42px;border-radius:5px;background:#293a20}
+    .j-flow{display:grid;grid-template-columns:1fr 38px 1fr;grid-template-rows:repeat(3,auto);align-items:center;gap:9px;width:min(550px,100%)}
+    .j-node{padding:12px 9px;border:1px solid rgba(208,223,0,.65);border-radius:8px;background:#172411;color:#eff4df;text-align:center;font-size:10px;font-weight:650;box-shadow:0 5px 18px rgba(0,0,0,.25)}
+    .j-node.primary{background:#35440c;color:#f4ffd0}.j-node.diamond{border-radius:3px;transform:rotate(45deg);padding:12px 4px}.j-node.diamond span{display:block;transform:rotate(-45deg)}
+    .j-connector{height:2px;background:var(--journey-accent);opacity:.7}
+    .j-check-layout{display:grid;grid-template-columns:1fr 42px 1fr;align-items:center;gap:15px;width:min(580px,100%)}
+    .j-check-card{padding:17px;border:1px solid rgba(208,223,0,.55);border-radius:10px;background:#11190d}
+    .j-check-card h4{margin:0 0 14px;color:#f3f5e9;font-size:11px;text-align:center}
+    .j-check-row{display:flex;align-items:center;gap:9px;margin:10px 0;color:rgba(255,255,255,.78);font-size:10px}
+    .j-check-row i{display:grid;place-items:center;width:17px;height:17px;border-radius:50%;background:var(--journey-accent);color:#101207;font-size:11px;font-style:normal;font-weight:900}
+    .journey-detail{padding:24px 27px 21px;border-top:1px solid rgba(208,223,0,.18);background:rgba(0,0,0,.16)}
+    .journey-detail-top{display:flex;align-items:center;gap:12px;margin-bottom:12px;color:var(--journey-accent);font-size:10px;font-weight:800;letter-spacing:1.8px}
+    .journey-detail-top:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,rgba(208,223,0,.35),transparent)}
+    .journey-detail h3{margin:0 0 10px;color:#fff;font-size:clamp(23px,2.5vw,34px);line-height:1.15;letter-spacing:-1px}
+    .journey-detail-copy{margin:0;color:rgba(255,255,255,.66);font-size:13px;line-height:1.65}
+    .journey-detail-lists{display:grid;grid-template-columns:1fr 1fr;gap:9px 22px;margin:17px 0 18px}
+    .journey-detail-point{display:flex;align-items:flex-start;gap:8px;color:rgba(255,255,255,.82);font-size:11px;line-height:1.5}
+    .journey-detail-point:before{content:"✓";display:grid;place-items:center;flex:0 0 17px;width:17px;height:17px;border-radius:50%;background:rgba(208,223,0,.14);color:var(--journey-accent);font-size:10px;font-weight:900}
+    .journey-detail-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:13px;border-top:1px solid rgba(208,223,0,.16)}
+    .journey-footer-link{color:var(--journey-accent);font-size:11px;font-weight:700;text-decoration:none}
+    .journey-controls{display:flex;align-items:center;gap:10px}
+    .journey-step-count{color:rgba(255,255,255,.58);font-size:11px;font-weight:700;white-space:nowrap}
+    .journey-nav-btn{padding:8px 12px;border:1px solid rgba(208,223,0,.38);border-radius:999px;background:transparent;color:#fff;font:600 10px 'Inter',sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
+    .journey-nav-btn:hover:not(:disabled){border-color:var(--journey-accent);background:rgba(208,223,0,.12)}
+    .journey-nav-btn.next{border-color:var(--journey-accent);background:var(--journey-accent);color:#111407}
+    .journey-nav-btn:disabled{opacity:.3;cursor:not-allowed}
+    @media(max-width:920px){.journey-stage{grid-template-columns:1fr}.journey-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.journey-tab{min-height:72px}.journey-workspace{min-height:550px}}
+    @media(max-width:600px){.journey-section{padding:58px 14px 35px}.journey-heading{font-size:42px;letter-spacing:-2px}.journey-heading-wrap{margin-bottom:26px}.journey-tabs{grid-template-columns:1fr;gap:7px}.journey-tab{min-height:62px;padding:9px 11px}.journey-workspace{grid-template-rows:minmax(215px,auto) auto;min-height:0}.journey-visual{min-height:230px;padding:38px 12px 24px}.journey-visual-label{top:13px;left:15px;font-size:8px}.journey-diagram{gap:9px}.j-window{padding:9px;width:54%}.j-code-lines{font-size:9px;gap:8px}.j-preview{padding:8px;width:36%}.j-preview-hero{font-size:10px;padding:13px 4px}.j-devices{gap:10px}.j-device.desktop{height:110px}.j-device.tablet{height:94px}.j-device.mobile{height:80px}.j-builder{grid-template-columns:75px 1fr;gap:6px;padding:8px}.j-widgets b{font-size:7px;padding:6px 3px}.j-page-banner{font-size:11px;padding:13px 4px}.j-flow{gap:6px}.j-node{padding:9px 4px;font-size:8px}.j-check-layout{gap:7px}.j-check-card{padding:9px}.j-check-row{font-size:8px;gap:5px}.journey-detail{padding:19px 15px 15px}.journey-detail h3{font-size:23px}.journey-detail-copy{font-size:12px}.journey-detail-lists{gap:8px 10px;margin:14px 0}.journey-detail-point{font-size:10px}.journey-detail-footer{align-items:flex-start;flex-wrap:wrap}.journey-controls{gap:6px}.journey-nav-btn{padding:7px 9px;font-size:9px}}
     @media(prefers-reduced-motion:reduce){.journey-section *{transition:none!important}}
 
   </style>
@@ -480,36 +511,29 @@
     <section class="journey-section" id="journey-section">
       <div class="journey-inner">
         <header class="journey-heading-wrap">
-          <p class="journey-kicker">MY PORTFOLIO / CAPABILITIES</p>
+          <p class="journey-kicker">WEB DEVELOPMENT / EXPERIENCE</p>
           <h2 class="journey-heading">MY <span>JOURNEY</span></h2>
           <p class="journey-subtitle">Skills, Tools and Technologies I Work With</p>
         </header>
         <div class="journey-stage">
-          <div class="journey-tabs" role="tablist" aria-label="Skills and experience">
-            <button class="journey-tab" type="button" role="tab" id="journey-tab-1" aria-selected="true" aria-controls="journey-workspace" data-skill="0"><span class="journey-tab-icon">✓</span><span>Testing &amp; Quality Assurance</span><span class="journey-tab-arrow">›</span></button>
-            <button class="journey-tab" type="button" role="tab" id="journey-tab-2" aria-selected="false" aria-controls="journey-workspace" tabindex="-1" data-skill="1"><span class="journey-tab-icon">↗</span><span>GHL Forms &amp; Automation</span><span class="journey-tab-arrow">›</span></button>
-            <button class="journey-tab" type="button" role="tab" id="journey-tab-3" aria-selected="false" aria-controls="journey-workspace" tabindex="-1" data-skill="2"><span class="journey-tab-icon">▧</span><span>GoHighLevel Website Development</span><span class="journey-tab-arrow">›</span></button>
-            <button class="journey-tab" type="button" role="tab" id="journey-tab-4" aria-selected="false" aria-controls="journey-workspace" tabindex="-1" data-skill="3"><span class="journey-tab-icon">W</span><span>WordPress &amp; Elementor Pro</span><span class="journey-tab-arrow">›</span></button>
-            <button class="journey-tab" type="button" role="tab" id="journey-tab-5" aria-selected="false" aria-controls="journey-workspace" tabindex="-1" data-skill="4"><span class="journey-tab-icon">&lt;/&gt;</span><span>Bootstrap &amp; JavaScript</span><span class="journey-tab-arrow">›</span></button>
-            <button class="journey-tab" type="button" role="tab" id="journey-tab-6" aria-selected="false" aria-controls="journey-workspace" tabindex="-1" data-skill="5"><span class="journey-tab-icon">▣</span><span>HTML &amp; CSS Fundamentals</span><span class="journey-tab-arrow">›</span></button>
+          <div class="journey-tabs" role="tablist" aria-label="My development journey">
+            <button class="journey-tab" type="button" role="tab" id="journey-tab-1" aria-selected="true" aria-controls="journey-workspace" data-skill="0"><span class="journey-tab-icon">&lt;/&gt;</span><span class="journey-tab-copy"><strong>HTML &amp; CSS Fundamentals</strong><small>VS Code, HTML structure, CSS styling and basic layouts.</small></span><span class="journey-tab-arrow">›</span></button>
+            <button class="journey-tab" type="button" role="tab" id="journey-tab-2" aria-selected="false" aria-controls="journey-workspace" tabindex="-1" data-skill="1"><span class="journey-tab-icon">▱</span><span class="journey-tab-copy"><strong>Bootstrap &amp; JavaScript</strong><small>Responsive layouts, Bootstrap components and JavaScript basics.</small></span><span class="journey-tab-arrow">›</span></button>
+            <button class="journey-tab" type="button" role="tab" id="journey-tab-3" aria-selected="false" aria-controls="journey-workspace" tabindex="-1" data-skill="2"><span class="journey-tab-icon">W</span><span class="journey-tab-copy"><strong>WordPress &amp; Elementor Pro</strong><small>WordPress websites, Elementor Pro and plugin integration.</small></span><span class="journey-tab-arrow">›</span></button>
+            <button class="journey-tab" type="button" role="tab" id="journey-tab-4" aria-selected="false" aria-controls="journey-workspace" tabindex="-1" data-skill="3"><span class="journey-tab-icon">↗</span><span class="journey-tab-copy"><strong>GoHighLevel Website Development</strong><small>Websites, landing pages and advanced CSS customization.</small></span><span class="journey-tab-arrow">›</span></button>
+            <button class="journey-tab" type="button" role="tab" id="journey-tab-5" aria-selected="false" aria-controls="journey-workspace" tabindex="-1" data-skill="4"><span class="journey-tab-icon">⌘</span><span class="journey-tab-copy"><strong>GHL Forms &amp; Automation</strong><small>Forms, conditional logic, workflows and email notifications.</small></span><span class="journey-tab-arrow">›</span></button>
+            <button class="journey-tab" type="button" role="tab" id="journey-tab-6" aria-selected="false" aria-controls="journey-workspace" tabindex="-1" data-skill="5"><span class="journey-tab-icon">✓</span><span class="journey-tab-copy"><strong>Testing &amp; Quality Assurance</strong><small>Responsive checks, form testing and workflow review.</small></span><span class="journey-tab-arrow">›</span></button>
           </div>
           <div class="journey-workspace" id="journey-workspace" role="tabpanel" aria-labelledby="journey-tab-1">
-            <canvas id="journey-three" aria-label="Animated three-dimensional developer workstation"></canvas>
+            <div class="journey-visual"><span class="journey-visual-label" id="journey-visual-label">HTML / CSS • PAGE STRUCTURE</span><div class="journey-diagram" id="journey-diagram" aria-hidden="true"></div></div>
             <div class="journey-detail">
-              <p class="journey-detail-eyebrow" id="journey-detail-eyebrow">01 / QUALITY ASSURANCE</p>
-              <h3 id="journey-detail-title">Testing &amp; Quality Assurance</h3>
-              <p class="journey-detail-copy" id="journey-detail-copy">I review websites and user flows carefully, checking responsive layouts, form behaviour and key interactions to help deliver a reliable experience.</p>
-              <div class="journey-chip-list" id="journey-detail-chips"><span class="journey-chip">Responsive testing</span><span class="journey-chip">Form validation</span><span class="journey-chip">Bug reporting</span></div>
-              <ul class="journey-checks" id="journey-detail-checks"><li>Cross-device layout checks</li><li>Forms and interaction testing</li><li>Visual quality review</li></ul>
-              <a class="journey-cta" href="#work">Explore My Work <span aria-hidden="true">→</span></a>
+              <div class="journey-detail-top"><span id="journey-stage">STAGE 01 / 06</span></div>
+              <h3 id="journey-detail-title">HTML &amp; CSS Fundamentals</h3>
+              <p class="journey-detail-copy" id="journey-detail-copy">Started my web development journey with VS Code, learning to build basic websites and page layouts.</p>
+              <div class="journey-detail-lists" id="journey-detail-lists"></div>
+              <div class="journey-detail-footer"><a class="journey-footer-link" id="journey-footer-link" href="#work">View Demo Website</a><div class="journey-controls"><button class="journey-nav-btn" id="journey-prev" type="button" disabled>← Previous</button><span class="journey-step-count" id="journey-count">01 / 06</span><button class="journey-nav-btn next" id="journey-next" type="button">Next →</button></div></div>
             </div>
           </div>
-        </div>
-        <div class="journey-bottom-strip" aria-label="Working principles">
-          <div class="journey-value"><span class="journey-value-icon">✦</span><div><strong>Quality Focus</strong><small>Attention to the details</small></div></div>
-          <div class="journey-value"><span class="journey-value-icon">ϟ</span><div><strong>Modern Tools</strong><small>Practical technology use</small></div></div>
-          <div class="journey-value"><span class="journey-value-icon">↗</span><div><strong>Continuous Growth</strong><small>Always learning and improving</small></div></div>
-          <div class="journey-value"><span class="journey-value-icon">◇</span><div><strong>Real Projects</strong><small>Turning ideas into experiences</small></div></div>
         </div>
       </div>
     </section>
@@ -517,172 +541,45 @@
 
 
 
-  <script type="module">
+  <script>
     const journeyItems=[
-      {eyebrow:"01 / QUALITY ASSURANCE",title:"Testing & Quality Assurance",copy:"I review websites and user flows carefully, checking responsive layouts, form behaviour and key interactions to help deliver a reliable experience.",chips:["Responsive testing","Form validation","Bug reporting"],checks:["Cross-device layout checks","Forms and interaction testing","Visual quality review"],ui:"QUALITY ASSURANCE"},
-      {eyebrow:"02 / GHL AUTOMATION",title:"GHL Forms & Automation",copy:"I build and configure lead-capture forms and practical automations in GoHighLevel, helping connect enquiries with the right follow-up process.",chips:["GHL Forms","Workflow Builder","Lead Capture","Follow-ups"],checks:["Form setup and testing","Workflow triggers and actions","Lead routing and follow-up"],ui:"GHL AUTOMATION"},
-      {eyebrow:"03 / WEBSITE DEVELOPMENT",title:"GoHighLevel Website Development",copy:"I create responsive websites and landing pages in GoHighLevel, shaping sections, styling and visitor journeys around clear business goals.",chips:["GoHighLevel","Landing Pages","Custom CSS","Responsive Design"],checks:["Page and section building","Custom styling and layout","Mobile optimisation"],ui:"WEBSITE BUILDER"},
-      {eyebrow:"04 / WORDPRESS",title:"WordPress & Elementor Pro",copy:"I build and customise WordPress pages with Elementor Pro, focusing on consistent layouts, polished sections and responsive behaviour.",chips:["WordPress","Elementor Pro","Page Design","Custom CSS"],checks:["Elementor page building","Reusable section layouts","Responsive adjustments"],ui:"WORDPRESS STUDIO"},
-      {eyebrow:"05 / FRONTEND",title:"Bootstrap & JavaScript",copy:"I use Bootstrap to structure responsive interfaces and JavaScript to add useful interactions and dynamic behaviour to web pages.",chips:["Bootstrap","JavaScript","Responsive Grid","DOM"],checks:["Responsive component layouts","Interactive page behaviour","Frontend debugging"],ui:"FRONTEND DEVELOPMENT"},
-      {eyebrow:"06 / WEB FOUNDATIONS",title:"HTML & CSS Fundamentals",copy:"I use semantic HTML and modern CSS to build structured web pages, style layouts and create consistent experiences across screen sizes.",chips:["HTML5","CSS3","Flexbox","Grid"],checks:["Semantic page structure","Modern CSS layouts","Responsive styling"],ui:"HTML & CSS"}
+      {label:"HTML / CSS • PAGE STRUCTURE",title:"HTML & CSS Fundamentals",copy:"Started my web development journey with VS Code, learning to build basic websites and page layouts.",points:["HTML structure and CSS styling","Basic website layouts","Element positioning and design","Demo Website 01 – Reyes"],footer:"View Demo Website",diagram:"code"},
+      {label:"RESPONSIVE WEB DESIGN",title:"Bootstrap & JavaScript",copy:"Moved on to responsive website development with Bootstrap and the fundamentals of JavaScript.",points:["Bootstrap framework and grid system","Responsive, mobile-friendly layouts","Pre-built components","JavaScript basics"],footer:"Core front-end learning",diagram:"devices"},
+      {label:"WORDPRESS • ELEMENTOR PRO",title:"WordPress & Elementor Pro",copy:"Explored WordPress website development and page-building tools through practical projects.",points:["WordPress website development","Elementor and Elementor Pro","Plugin integration and setup","Headers, footers and responsive pages"],footer:"View 3 Projects",diagram:"elementor"},
+      {label:"GOHIGHLEVEL • WEBSITE & FUNNEL",title:"GoHighLevel Website Development",copy:"Focused on website design, responsive layouts and advanced visual customization in GHL.",points:["Websites and landing pages","Advanced CSS and visual effects","Hover effects, transitions and animations","Desktop, tablet and mobile layouts"],footer:"View 11 Projects",diagram:"ghl"},
+      {label:"CRM AUTOMATION WORKFLOW",title:"GHL Forms & Automation",copy:"Configured forms and automated workflows using contact details, selected options and conditional logic.",points:["Forms and workflow configuration","Conditional and If/Else logic","Email and notification actions","Workflow testing and publishing"],footer:"View 2 Workflows",diagram:"workflow"},
+      {label:"QUALITY ASSURANCE • TEST & REVIEW",title:"Testing & Quality Assurance",copy:"Tested websites, forms and workflows to confirm that layouts and functionality work as expected.",points:["Responsive layout checks","CSS effects and element functionality","Form submission testing","Workflow checks and adjustments"],footer:"Test • Review • Improve",diagram:"qa"}
     ];
+    const diagramTemplates={
+      code:`<div class="j-window"><div class="j-window-bar"><i class="j-dot"></i><i class="j-dot"></i><i class="j-dot"></i><span style="margin-left:9px">index.html</span></div><div class="j-code-lines"><div><span>01</span> &lt;header&gt;</div><div><span>02</span> &nbsp;&lt;h1&gt;Hello&lt;/h1&gt;</div><div><span>03</span> &lt;section&gt;</div><div><span>04</span> &nbsp;&lt;p&gt;My website&lt;/p&gt;</div><div><span>05</span> &lt;/section&gt;</div></div></div><div class="j-arrow">→</div><div class="j-preview"><div class="j-preview-top">LIVE WEBSITE</div><div class="j-preview-hero">BUILD YOUR IDEA</div><div class="j-preview-line"></div><div class="j-preview-line" style="width:65%"></div><div class="j-preview-button">BUTTON</div></div>`,
+      devices:`<div class="j-devices"><div class="j-device desktop"><span></span><span></span><span></span><span class="j-device-label">DESKTOP</span></div><div class="j-device tablet"><span></span><span></span><span class="j-device-label">TABLET</span></div><div class="j-device mobile"><span></span><span></span><span class="j-device-label">MOBILE</span></div></div>`,
+      elementor:`<div class="j-builder"><div class="j-widgets"><b>WIDGETS</b><b>Heading</b><b>Image</b><b>Button</b><b>Columns</b></div><div class="j-page"><div class="j-preview-top">YOUR BRAND WEBSITE</div><div class="j-page-banner">DESIGN YOUR FUTURE</div><div class="j-page-blocks"><span></span><span></span></div></div></div>`,
+      ghl:`<div class="j-builder"><div class="j-widgets"><b>PAGE ELEMENTS</b><b>Hero section</b><b>Services</b><b>Lead form</b><b>CTA button</b></div><div class="j-page"><div class="j-preview-top">LANDING PAGE BUILDER</div><div class="j-page-banner">GROW YOUR BUSINESS</div><div class="j-page-blocks"><span></span><span></span></div></div></div>`,
+      workflow:`<div class="j-flow"><div class="j-node primary" style="grid-column:2">NEW LEAD</div><div class="j-node" style="grid-column:1;grid-row:2">MATCH FOUND</div><div class="j-node diamond" style="grid-column:2;grid-row:2"><span>IF / ELSE</span></div><div class="j-node" style="grid-column:3;grid-row:2">NO MATCH</div><div class="j-node" style="grid-column:1;grid-row:3">UPDATE CONTACT</div><div class="j-node primary" style="grid-column:2;grid-row:3">SEND EMAIL</div><div class="j-node" style="grid-column:3;grid-row:3">NOTIFY TEAM</div></div>`,
+      qa:`<div class="j-check-layout"><div class="j-check-card"><h4>TEST CHECKLIST</h4><div class="j-check-row"><i>✓</i><span>Responsive layout</span></div><div class="j-check-row"><i>✓</i><span>Form validation</span></div><div class="j-check-row"><i>✓</i><span>Interactions</span></div></div><div class="j-arrow">→</div><div class="j-check-card"><h4>FINAL REVIEW</h4><div class="j-check-row"><i>✓</i><span>Desktop</span></div><div class="j-check-row"><i>✓</i><span>Tablet</span></div><div class="j-check-row"><i>✓</i><span>Mobile</span></div></div></div>`
+    };
     const journeyTabs=[...document.querySelectorAll(".journey-tab")];
-    const setText=(id,value)=>{const el=document.getElementById(id);if(el)el.textContent=value};
+    let activeJourney=0;
     function selectJourney(index,focus=false){
-      const item=journeyItems[index];
-      journeyTabs.forEach((tab,i)=>{const active=i===index;tab.setAttribute("aria-selected",String(active));tab.tabIndex=active?0:-1;if(active)document.getElementById("journey-workspace").setAttribute("aria-labelledby",tab.id)});
-      if(focus)journeyTabs[index].focus();
-      setText("journey-detail-eyebrow",item.eyebrow);setText("journey-detail-title",item.title);setText("journey-detail-copy",item.copy);
-      const chips=document.getElementById("journey-detail-chips");chips.replaceChildren(...item.chips.map(t=>{const el=document.createElement("span");el.className="journey-chip";el.textContent=t;return el}));
-      const checks=document.getElementById("journey-detail-checks");checks.replaceChildren(...item.checks.map(t=>{const el=document.createElement("li");el.textContent=t;return el}));
-      if(window.journeySceneSetMode)window.journeySceneSetMode(index);
+      activeJourney=Math.max(0,Math.min(journeyItems.length-1,index));
+      const item=journeyItems[activeJourney];
+      journeyTabs.forEach((tab,i)=>{const active=i===activeJourney;tab.setAttribute("aria-selected",String(active));tab.tabIndex=active?0:-1;if(active)document.getElementById("journey-workspace").setAttribute("aria-labelledby",tab.id)});
+      if(focus)journeyTabs[activeJourney].focus();
+      document.getElementById("journey-visual-label").textContent=item.label;
+      document.getElementById("journey-diagram").innerHTML=diagramTemplates[item.diagram];
+      document.getElementById("journey-stage").textContent="STAGE "+String(activeJourney+1).padStart(2,"0")+" / 06";
+      document.getElementById("journey-count").textContent=String(activeJourney+1).padStart(2,"0")+" / 06";
+      document.getElementById("journey-detail-title").textContent=item.title;
+      document.getElementById("journey-detail-copy").textContent=item.copy;
+      const list=document.getElementById("journey-detail-lists");list.replaceChildren(...item.points.map(point=>{const el=document.createElement("div");el.className="journey-detail-point";el.textContent=point;return el}));
+      const link=document.getElementById("journey-footer-link");link.textContent=item.footer;link.href="#work";
+      document.getElementById("journey-prev").disabled=activeJourney===0;
+      document.getElementById("journey-next").disabled=activeJourney===journeyItems.length-1;
     }
-    journeyTabs.forEach((tab,index)=>{
-      tab.addEventListener("click",()=>selectJourney(index));
-      tab.addEventListener("keydown",event=>{if(!["ArrowDown","ArrowUp","ArrowRight","ArrowLeft","Home","End"].includes(event.key))return;event.preventDefault();let next=index;if(event.key==="Home")next=0;else if(event.key==="End")next=journeyTabs.length-1;else if(event.key==="ArrowDown"||event.key==="ArrowRight")next=(index+1)%journeyTabs.length;else next=(index-1+journeyTabs.length)%journeyTabs.length;selectJourney(next,true)});
-    });
-
-    const canvas=document.getElementById("journey-three");
-    const reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    // Three.js scene: refined 3D workstation with a crisp, skill-specific interface.
-    const canvas=document.getElementById("journey-three");
-    const reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if(canvas&&!reducedMotion){
-      import("https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js").then(THREE=>{
-        if(!canvas.isConnected)return;
-        const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:"high-performance"});
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
-        renderer.outputColorSpace=THREE.SRGBColorSpace;
-        renderer.toneMapping=THREE.ACESFilmicToneMapping;
-        renderer.toneMappingExposure=1.15;
-        renderer.shadowMap.enabled=true;
-        renderer.shadowMap.type=THREE.PCFSoftShadowMap;
-
-        const scene=new THREE.Scene();
-        const camera=new THREE.PerspectiveCamera(34,1,.1,100);
-        camera.position.set(.85,2.15,11.6);
-        camera.lookAt(.85,.0,0);
-
-        scene.add(new THREE.HemisphereLight(0xe8f0d4,0x171b0c,2.0));
-        const keyLight=new THREE.DirectionalLight(0xe2f5a0,3.1);
-        keyLight.position.set(-3,6,5);keyLight.castShadow=true;
-        keyLight.shadow.mapSize.set(1024,1024);scene.add(keyLight);
-        const limeLight=new THREE.PointLight(0xd0df00,25,12);
-        limeLight.position.set(2,2,2);scene.add(limeLight);
-        const fillLight=new THREE.PointLight(0x9bb6ff,8,10);
-        fillLight.position.set(-4,1,-3);scene.add(fillLight);
-
-        const root=new THREE.Group();root.position.x=1.55;root.scale.setScalar(.82);scene.add(root);
-        const metal=new THREE.MeshStandardMaterial({color:0x333a2b,metalness:.88,roughness:.2});
-        const darkMetal=new THREE.MeshStandardMaterial({color:0x11150e,metalness:.72,roughness:.25});
-        const limeMat=new THREE.MeshStandardMaterial({color:0xd0df00,emissive:0x596600,emissiveIntensity:.8,metalness:.5,roughness:.24});
-        const glassMat=new THREE.MeshPhysicalMaterial({color:0x11170b,metalness:.25,roughness:.12,clearcoat:1,clearcoatRoughness:.08});
-
-        // Floating machined workstation base.
-        const base=new THREE.Mesh(new THREE.CylinderGeometry(3.35,3.55,.24,96),darkMetal);
-        base.position.y=-1.75;base.receiveShadow=true;root.add(base);
-        const baseRim=new THREE.Mesh(new THREE.TorusGeometry(3.31,.026,10,160),new THREE.MeshBasicMaterial({color:0xd0df00}));
-        baseRim.rotation.x=Math.PI/2;baseRim.position.y=-1.61;root.add(baseRim);
-        const innerRim=new THREE.Mesh(new THREE.TorusGeometry(2.88,.009,6,160),new THREE.MeshBasicMaterial({color:0x839000,transparent:true,opacity:.65}));
-        innerRim.rotation.x=Math.PI/2;innerRim.position.y=-1.61;root.add(innerRim);
-
-        // Premium angled desktop monitor with a high-resolution rendered interface.
-        const monitor=new THREE.Group();monitor.position.set(-.12,-.58,.15);root.add(monitor);
-        const screenFrame=new THREE.Mesh(new THREE.BoxGeometry(3.55,2.32,.16),metal);
-        screenFrame.position.set(0,.8,-.68);screenFrame.castShadow=true;monitor.add(screenFrame);
-        const screenFace=new THREE.Mesh(new THREE.BoxGeometry(3.39,2.16,.035),glassMat);
-        screenFace.position.set(0,.8,-.585);monitor.add(screenFace);
-
-        const uiCanvas=document.createElement("canvas");uiCanvas.width=2400;uiCanvas.height=1520;
-        const ctx=uiCanvas.getContext("2d");ctx.scale(2,2);
-        const uiNames=["QUALITY ASSURANCE","GHL AUTOMATION","WEBSITE BUILDER","WORDPRESS STUDIO","FRONTEND DEVELOPMENT","HTML & CSS"];
-        function drawInterface(index){
-          const w=uiCanvas.width,h=uiCanvas.height;
-          ctx.clearRect(0,0,w,h);
-          const bg=ctx.createLinearGradient(0,0,w,h);bg.addColorStop(0,"#11170c");bg.addColorStop(1,"#080b07");
-          ctx.fillStyle=bg;ctx.fillRect(0,0,w,h);
-          ctx.fillStyle="#d0df00";ctx.fillRect(0,0,w,13);
-          ctx.fillStyle="#20291a";ctx.fillRect(0,13,190,h-13);
-          ctx.fillStyle="#d0df00";ctx.font="700 25px Arial";ctx.fillText("IBRAHIM / STUDIO",28,66);
-          for(let i=0;i<5;i++){ctx.fillStyle=i===index%5?"#d0df00":"#64705b";ctx.fillRect(28,112+i*58,128,8);ctx.fillStyle="#34402a";ctx.fillRect(28,130+i*58,95,5)}
-          ctx.fillStyle="#f4f6ec";ctx.font="600 35px Arial";ctx.fillText(uiNames[index],230,78);
-          ctx.fillStyle="#839078";ctx.font="18px Arial";ctx.fillText("WORKSPACE  /  OVERVIEW",230,112);
-          // Metric tiles.
-          for(let i=0;i<3;i++){
-            const x=230+i*300;
-            ctx.fillStyle="#171f12";ctx.strokeStyle="#3d4b24";ctx.lineWidth=2;ctx.beginPath();ctx.roundRect(x,150,270,112,14);ctx.fill();ctx.stroke();
-            ctx.fillStyle="#9ca88d";ctx.font="17px Arial";ctx.fillText(["PROJECT STATUS","ACTIVE TASKS","QUALITY SCORE"][i],x+20,184);
-            ctx.fillStyle=i===2?"#d0df00":"#f4f6ec";ctx.font="bold 34px Arial";ctx.fillText([["Review","Flow","Build","Design","Script","Structure"][index],"06","Ready"][i],x+20,231);
-          }
-          // Main work panel.
-          ctx.fillStyle="#121a0e";ctx.strokeStyle="#354326";ctx.lineWidth=2;ctx.beginPath();ctx.roundRect(230,292,870,410,15);ctx.fill();ctx.stroke();
-          ctx.fillStyle="#f4f6ec";ctx.font="600 23px Arial";ctx.fillText(["Test coverage","Workflow sequence","Page composition","Elementor layout","Interactive components","Document structure"][index],260,338);
-          ctx.strokeStyle="#53623a";ctx.lineWidth=2;
-          for(let i=0;i<5;i++){const y=385+i*58;ctx.fillStyle="#26321b";ctx.beginPath();ctx.roundRect(260,y,810,38,7);ctx.fill();ctx.fillStyle="#d0df00";ctx.beginPath();ctx.roundRect(276,y+12,120+((i*97+index*53)%430),13,6);ctx.fill();ctx.fillStyle="#9aa68d";ctx.font="15px Arial";ctx.fillText(["Structure","Responsive checks","Interactions","Content review","Final polish"][i],700,y+25)}
-          ctx.fillStyle="#d0df00";ctx.fillRect(230,722,870,3);
-        }
-        drawInterface(0);
-        const uiTexture=new THREE.CanvasTexture(uiCanvas);uiTexture.colorSpace=THREE.SRGBColorSpace;uiTexture.anisotropy=renderer.capabilities.getMaxAnisotropy();
-        const uiPlane=new THREE.Mesh(new THREE.PlaneGeometry(3.34,2.11),new THREE.MeshBasicMaterial({map:uiTexture}));
-        uiPlane.position.set(0,.8,-.558);monitor.add(uiPlane);
-        const stand=new THREE.Mesh(new THREE.CylinderGeometry(.13,.2,.68,32),metal);stand.position.set(0,-.47,-.62);monitor.add(stand);
-        const foot=new THREE.Mesh(new THREE.BoxGeometry(1.15,.09,.62),darkMetal);foot.position.set(0,-.81,-.53);monitor.add(foot);
-        const keyboard=new THREE.Mesh(new THREE.BoxGeometry(2.2,.07,.62),metal);keyboard.position.set(0,-.99,.95);keyboard.rotation.x=-.04;monitor.add(keyboard);
-        for(let row=0;row<3;row++)for(let col=0;col<13;col++){
-          const key=new THREE.Mesh(new THREE.BoxGeometry(.115,.018,.105),darkMetal);
-          key.position.set(-.98+col*.16,-.948,.75+row*.16);monitor.add(key);
-        }
-
-        // Floating glass information panels and precision accent geometry.
-        const panelMat=new THREE.MeshPhysicalMaterial({color:0x182012,metalness:.35,roughness:.22,transparent:true,opacity:.92,clearcoat:1});
-        const floating=[];
-        for(let i=0;i<3;i++){
-          const panel=new THREE.Group();
-          const plate=new THREE.Mesh(new THREE.BoxGeometry(1.12,.72,.055),panelMat);panel.add(plate);
-          const edge=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(1.12,.72,.06)),new THREE.LineBasicMaterial({color:0xd0df00,transparent:true,opacity:.85}));panel.add(edge);
-          for(let j=0;j<3;j++){const bar=new THREE.Mesh(new THREE.BoxGeometry(.72,.035,.012),new THREE.MeshBasicMaterial({color:j===0?0xd0df00:0x78836a,transparent:true,opacity:.9}));bar.position.set(-.08,.17-j*.15,.04);panel.add(bar)}
-          panel.position.set(i===0?-2.55:2.45,i===1?.25:.7,i===2?-.15:-.2);
-          panel.rotation.y=i===0?.32:-.32;panel.rotation.z=i===1?-.12:.08;
-          root.add(panel);floating.push(panel);
-        }
-
-        // Delicate orbital rings and restrained particles.
-        const orb=new THREE.Mesh(new THREE.IcosahedronGeometry(.48,2),new THREE.MeshBasicMaterial({color:0xd0df00,wireframe:true,transparent:true,opacity:.72}));
-        orb.position.set(0,2.25,-.35);root.add(orb);
-        const orbit=new THREE.Mesh(new THREE.TorusGeometry(.88,.012,8,140),new THREE.MeshBasicMaterial({color:0xd0df00,transparent:true,opacity:.8}));
-        orbit.position.copy(orb.position);orbit.rotation.set(1.08,.2,.2);root.add(orbit);
-        const orbit2=new THREE.Mesh(new THREE.TorusGeometry(1.08,.008,6,140),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.23}));
-        orbit2.position.copy(orb.position);orbit2.rotation.set(.4,1.1,.3);root.add(orbit2);
-        const particleCount=220,positions=new Float32Array(particleCount*3);
-        for(let i=0;i<particleCount;i++){positions[i*3]=(Math.random()-.5)*9;positions[i*3+1]=(Math.random()-.5)*5;positions[i*3+2]=(Math.random()-.5)*4-1}
-        const particleGeometry=new THREE.BufferGeometry();particleGeometry.setAttribute("position",new THREE.BufferAttribute(positions,3));
-        const particles=new THREE.Points(particleGeometry,new THREE.PointsMaterial({color:0xd0df00,size:.014,transparent:true,opacity:.58}));root.add(particles);
-
-        let targetX=0,targetY=0,pointerX=0,pointerY=0,activeMode=0;
-        window.journeySceneSetMode=index=>{
-          activeMode=index;drawInterface(index);uiTexture.needsUpdate=true;
-          limeLight.color.setHex([0xd0df00,0xc6e56a,0xd0df00,0x9ecb72,0xa8c8ff,0xd0df00][index]);
-          floating.forEach((panel,i)=>{panel.scale.setScalar(1+(index%3)*.035);panel.rotation.y=(i%2?-.32:.32)+(index-2.5)*.025});
-        };
-        const onPointer=e=>{const r=canvas.getBoundingClientRect();targetX=((e.clientX-r.left)/r.width-.5)*.42;targetY=((e.clientY-r.top)/r.height-.5)*.26};
-        canvas.parentElement.addEventListener("pointermove",onPointer,{passive:true});
-        const resize=()=>{const r=canvas.getBoundingClientRect();renderer.setSize(Math.max(1,r.width),Math.max(1,r.height),false);camera.aspect=Math.max(1,r.width)/Math.max(1,r.height);camera.updateProjectionMatrix()};
-        const observer=new ResizeObserver(resize);observer.observe(canvas.parentElement);resize();
-        let frame=0;
-        const animate=()=>{
-          if(!canvas.isConnected){observer.disconnect();renderer.dispose();uiTexture.dispose();return}
-          frame=requestAnimationFrame(animate);
-          pointerX+=(targetX-pointerX)*.035;pointerY+=(targetY-pointerY)*.035;
-          root.rotation.y=pointerX*.22+Math.sin(frame*.003)*.025;
-          root.rotation.x=pointerY*.12;
-          orb.rotation.y+=.004;orbit.rotation.z+=.0018;orbit2.rotation.z-=.0012;
-          floating.forEach((panel,i)=>{panel.position.y+=(.7+Math.sin(frame*.018+i*2)*.07-panel.position.y)*.025});
-          renderer.render(scene,camera);
-        };
-        animate();
-        window.addEventListener("pagehide",()=>{cancelAnimationFrame(frame);observer.disconnect();renderer.dispose();uiTexture.dispose()},{once:true});
-      }).catch(()=>{canvas.style.display="none"});
-    }
+    journeyTabs.forEach((tab,index)=>{tab.addEventListener("click",()=>selectJourney(index));tab.addEventListener("keydown",event=>{if(!["ArrowDown","ArrowUp","ArrowRight","ArrowLeft","Home","End"].includes(event.key))return;event.preventDefault();let next=index;if(event.key==="Home")next=0;else if(event.key==="End")next=journeyTabs.length-1;else if(event.key==="ArrowDown"||event.key==="ArrowRight")next=(index+1)%journeyTabs.length;else next=(index-1+journeyTabs.length)%journeyTabs.length;selectJourney(next,true)})});
+    document.getElementById("journey-prev").addEventListener("click",()=>selectJourney(activeJourney-1));
+    document.getElementById("journey-next").addEventListener("click",()=>selectJourney(activeJourney+1));
+    selectJourney(0);
   </script>
 
   <script>
