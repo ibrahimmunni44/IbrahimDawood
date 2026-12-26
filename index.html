@@ -465,6 +465,40 @@
     @media(max-width:600px){.journey-section{padding:58px 14px 35px}.journey-heading{font-size:42px;letter-spacing:-2px}.journey-heading-wrap{margin-bottom:26px}.journey-tabs{grid-template-columns:1fr;gap:7px}.journey-tab{min-height:62px;padding:9px 11px}.journey-workspace{grid-template-rows:minmax(215px,auto) auto;min-height:0}.journey-visual{min-height:230px;padding:38px 12px 24px}.journey-visual-label{top:13px;left:15px;font-size:8px}.journey-diagram{gap:9px}.j-window{padding:9px;width:54%}.j-code-lines{font-size:9px;gap:8px}.j-preview{padding:8px;width:36%}.j-preview-hero{font-size:10px;padding:13px 4px}.j-devices{gap:10px}.j-device.desktop{height:110px}.j-device.tablet{height:94px}.j-device.mobile{height:80px}.j-builder{grid-template-columns:75px 1fr;gap:6px;padding:8px}.j-widgets b{font-size:7px;padding:6px 3px}.j-page-banner{font-size:11px;padding:13px 4px}.j-flow{gap:6px}.j-node{padding:9px 4px;font-size:8px}.j-check-layout{gap:7px}.j-check-card{padding:9px}.j-check-row{font-size:8px;gap:5px}.journey-detail{padding:19px 15px 15px}.journey-detail h3{font-size:23px}.journey-detail-copy{font-size:12px}.journey-detail-lists{gap:8px 10px;margin:14px 0}.journey-detail-point{font-size:10px}.journey-detail-footer{align-items:flex-start;flex-wrap:wrap}.journey-controls{gap:6px}.journey-nav-btn{padding:7px 9px;font-size:9px}}
     @media(prefers-reduced-motion:reduce){.journey-section *{transition:none!important}}
 
+    /* MY JOURNEY motion layer — subtle, theme-matched effects */
+    .journey-section{--journey-accent:#d0df00}
+    .journey-section:after{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:.25;background-image:radial-gradient(circle at 7% 22%,var(--journey-accent) 0 1px,transparent 2px),radial-gradient(circle at 19% 72%,rgba(255,255,255,.8) 0 1px,transparent 2px),radial-gradient(circle at 37% 18%,var(--journey-accent) 0 1px,transparent 2px),radial-gradient(circle at 63% 83%,rgba(255,255,255,.75) 0 1px,transparent 2px),radial-gradient(circle at 87% 28%,var(--journey-accent) 0 1px,transparent 2px),radial-gradient(circle at 95% 72%,rgba(255,255,255,.7) 0 1px,transparent 2px);background-size:100% 100%;animation:journey-spark-drift 14s ease-in-out infinite alternate}
+    .journey-tab{position:relative;overflow:hidden;isolation:isolate}
+    .journey-tab:after{content:"";position:absolute;z-index:-1;top:-80%;left:-65%;width:42%;height:260%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,rgba(208,223,0,.13),transparent);transition:left .65s ease}
+    .journey-tab:hover:after,.journey-tab[aria-selected=true]:after{left:130%}
+    .journey-tab[aria-selected=true]{animation:journey-tab-pulse 3.4s ease-in-out infinite}
+    .journey-tab-icon{transition:transform .35s ease,box-shadow .35s ease}
+    .journey-tab:hover .journey-tab-icon,.journey-tab[aria-selected=true] .journey-tab-icon{transform:rotate(-5deg) scale(1.07);box-shadow:0 0 18px rgba(208,223,0,.16)}
+    .journey-workspace{position:relative}
+    .journey-workspace:after{content:"";position:absolute;z-index:4;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(110deg,transparent 20%,rgba(208,223,0,.045) 50%,transparent 80%);transform:translateX(-110%);animation:journey-panel-scan 9s ease-in-out infinite}
+    .journey-visual{isolation:isolate}
+    .journey-visual:after{content:"";position:absolute;z-index:0;inset:10% 8%;border:1px solid rgba(208,223,0,.12);border-radius:50%;transform:scale(.78);animation:journey-orbit 16s linear infinite}
+    .journey-diagram{animation:journey-diagram-in .65s cubic-bezier(.2,.75,.25,1) both}
+    .journey-diagram.journey-changing{animation:journey-diagram-out .18s ease both}
+    .j-window,.j-preview,.j-device,.j-builder,.j-check-card,.j-node{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+    .journey-diagram:hover .j-window,.journey-diagram:hover .j-preview,.journey-diagram:hover .j-device,.journey-diagram:hover .j-builder,.journey-diagram:hover .j-check-card{transform:translateY(-5px);box-shadow:0 18px 38px rgba(0,0,0,.38),0 0 24px rgba(208,223,0,.12)}
+    .j-node{animation:journey-node-glow 3.5s ease-in-out infinite alternate}
+    .j-node:nth-child(2n){animation-delay:.5s}
+    .journey-detail{animation:journey-detail-in .55s cubic-bezier(.2,.75,.25,1) both}
+    .journey-detail-point{transition:transform .25s ease,color .25s ease}
+    .journey-detail-point:hover{transform:translateX(5px);color:#fff}
+    .journey-nav-btn.next{box-shadow:0 0 0 0 rgba(208,223,0,.3);animation:journey-next-glow 2.8s ease-out infinite}
+    @keyframes journey-spark-drift{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,-12px,0)}}
+    @keyframes journey-tab-pulse{0%,100%{box-shadow:inset 3px 0 var(--journey-accent),0 0 12px rgba(208,223,0,.05)}50%{box-shadow:inset 3px 0 var(--journey-accent),0 0 25px rgba(208,223,0,.13)}}
+    @keyframes journey-panel-scan{0%,70%,100%{transform:translateX(-110%)}88%{transform:translateX(110%)}}
+    @keyframes journey-orbit{to{transform:rotate(360deg) scale(.78)}}
+    @keyframes journey-diagram-in{from{opacity:0;transform:translateY(14px) scale(.97);filter:blur(5px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+    @keyframes journey-diagram-out{to{opacity:0;transform:translateY(-7px) scale(.985);filter:blur(4px)}}
+    @keyframes journey-detail-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes journey-node-glow{from{box-shadow:0 5px 18px rgba(0,0,0,.22)}to{box-shadow:0 5px 23px rgba(208,223,0,.12)}}
+    @keyframes journey-next-glow{0%{box-shadow:0 0 0 0 rgba(208,223,0,.24)}70%{box-shadow:0 0 0 8px rgba(208,223,0,0)}100%{box-shadow:0 0 0 0 rgba(208,223,0,0)}}
+    @media(prefers-reduced-motion:reduce){.journey-section:after,.journey-tab[aria-selected=true],.journey-workspace:after,.journey-visual:after,.journey-diagram,.journey-detail,.j-node,.journey-nav-btn.next{animation:none!important}.journey-tab:after{display:none}}
+
   </style>
 </head>
 <body>
@@ -566,7 +600,10 @@
       journeyTabs.forEach((tab,i)=>{const active=i===activeJourney;tab.setAttribute("aria-selected",String(active));tab.tabIndex=active?0:-1;if(active)document.getElementById("journey-workspace").setAttribute("aria-labelledby",tab.id)});
       if(focus)journeyTabs[activeJourney].focus();
       document.getElementById("journey-visual-label").textContent=item.label;
-      document.getElementById("journey-diagram").innerHTML=diagramTemplates[item.diagram];
+      const diagram=document.getElementById("journey-diagram");
+      diagram.classList.remove("journey-changing");void diagram.offsetWidth;diagram.classList.add("journey-changing");
+      window.setTimeout(()=>{diagram.innerHTML=diagramTemplates[item.diagram];diagram.classList.remove("journey-changing");},170);
+      const detail=document.querySelector(".journey-detail");detail.style.animation="none";void detail.offsetWidth;detail.style.animation="";
       document.getElementById("journey-stage").textContent="STAGE "+String(activeJourney+1).padStart(2,"0")+" / 06";
       document.getElementById("journey-count").textContent=String(activeJourney+1).padStart(2,"0")+" / 06";
       document.getElementById("journey-detail-title").textContent=item.title;
