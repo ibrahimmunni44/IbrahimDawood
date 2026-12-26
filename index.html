@@ -391,39 +391,84 @@
 
 
 
-/* Three.js MY JOURNEY experience */
-.journey-section{--ja:#d0df00;position:relative;isolation:isolate;overflow:hidden;padding:clamp(64px,7vw,100px) clamp(16px,4vw,60px) 72px;background:#090b08;color:#f5f6ee}
-.journey-section:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 42%,rgba(208,223,0,.075),transparent 58%),linear-gradient(180deg,#0b0d09,#080a08)}
-.journey-inner{width:min(1500px,100%);margin:auto}
-.journey-heading-wrap{display:flex;align-items:end;justify-content:space-between;gap:24px;margin:0 auto 24px}
-.journey-kicker{margin:0 0 14px;color:var(--ja);font-size:10px;font-weight:800;letter-spacing:3px}
-.journey-heading{margin:0;color:#fff;font-size:clamp(44px,6vw,82px);line-height:.92;letter-spacing:-.075em;font-weight:850}
-.journey-heading span{color:var(--ja)}
-.journey-subtitle{max-width:365px;margin:0 0 5px;color:rgba(255,255,255,.58);font-size:13px;line-height:1.8;text-align:right}
-.journey-universe{position:relative;height:clamp(470px,55vw,700px);overflow:hidden;border:1px solid rgba(208,223,0,.15);background:#080b09;box-shadow:0 30px 90px rgba(0,0,0,.45),inset 0 1px rgba(255,255,255,.04)}
-.journey-universe:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(5,7,5,.1),transparent 35%,rgba(5,7,5,.3))}
-.journey-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;outline:0}
-.journey-hud{position:absolute;z-index:3;top:20px;left:22px;display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.55);font:800 9px Inter,sans-serif;letter-spacing:2px;pointer-events:none}
-.journey-hud:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ja);box-shadow:0 0 12px var(--ja)}
-.journey-fps{position:absolute;z-index:3;top:17px;right:22px;color:rgba(255,255,255,.38);font:10px monospace;letter-spacing:1px;pointer-events:none}
-.journey-hint{position:absolute;z-index:3;left:22px;bottom:18px;color:rgba(255,255,255,.42);font:9px Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;pointer-events:none}
-.journey-detail{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;margin-top:16px;padding:23px 27px;border:1px solid rgba(208,223,0,.18);background:linear-gradient(110deg,rgba(208,223,0,.07),rgba(255,255,255,.018) 52%,rgba(0,0,0,.18));box-shadow:0 18px 50px rgba(0,0,0,.25)}
-.journey-detail-top{margin:0 0 9px;color:var(--ja);font:800 10px monospace;letter-spacing:2px}
-.journey-detail h3{margin:0 0 8px;color:#fff;font-size:clamp(23px,3vw,34px);letter-spacing:-1.3px}
-.journey-detail-copy{max-width:760px;margin:0;color:rgba(255,255,255,.62);font-size:13px;line-height:1.75}
-.journey-detail-lists{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.journey-detail-point{padding:7px 10px;border:1px solid rgba(208,223,0,.14);background:rgba(255,255,255,.025);color:rgba(255,255,255,.76);font-size:10px}
-.journey-detail-point:before{content:"↗";margin-right:7px;color:var(--ja)}
-.journey-detail-footer{display:flex;align-items:center;justify-content:flex-end;gap:12px}
-.journey-controls{display:flex;align-items:center;gap:9px}
-.journey-step-count{color:rgba(255,255,255,.5);font:10px monospace;white-space:nowrap}
-.journey-nav-btn{padding:10px 13px;border:1px solid rgba(208,223,0,.35);background:transparent;color:#fff;font:600 10px Inter,sans-serif;cursor:pointer;transition:all .25s}
-.journey-nav-btn:hover:not(:disabled){border-color:var(--ja);color:var(--ja);box-shadow:0 0 18px rgba(208,223,0,.12)}
-.journey-nav-btn.next{background:var(--ja);border-color:var(--ja);color:#101207}
-.journey-nav-btn:disabled{opacity:.25;cursor:not-allowed}
-@media(max-width:900px){.journey-detail{grid-template-columns:1fr}.journey-detail-footer{justify-content:flex-start}.journey-universe{height:590px}}
-@media(max-width:620px){.journey-section{padding:58px 12px 46px}.journey-heading-wrap{display:block;margin-bottom:18px}.journey-subtitle{margin-top:14px;text-align:left;font-size:12px}.journey-universe{height:470px}.journey-hud{top:14px;left:14px;font-size:8px}.journey-fps{top:13px;right:14px;font-size:8px}.journey-hint{left:14px;bottom:12px;font-size:8px}.journey-detail{padding:19px 16px;gap:16px}.journey-detail h3{font-size:25px}.journey-detail-copy{font-size:12px}.journey-detail-point{font-size:9px;padding:6px 8px}.journey-detail-footer{flex-wrap:wrap}.journey-nav-btn{padding:8px 10px;font-size:9px}}
-@media(prefers-reduced-motion:reduce){.journey-universe *{scroll-behavior:auto!important}}
+/* MY JOURNEY — editorial development archive */
+.journey-section{--journey-accent:#d0df00;position:relative;padding:clamp(68px,8vw,112px) clamp(20px,5vw,76px) 92px;background:#0b0c08;color:#f4f4ed;overflow:hidden}
+.journey-inner{width:min(1320px,100%);margin:0 auto}
+.journey-topline{display:flex;align-items:center;justify-content:space-between;padding-bottom:17px;border-bottom:1px solid rgba(255,255,255,.17);color:rgba(255,255,255,.5);font-size:10px;letter-spacing:2px;text-transform:uppercase}
+.journey-topline strong{color:var(--journey-accent);font-weight:700}
+.journey-heading-wrap{display:grid;grid-template-columns:1fr minmax(230px,360px);align-items:end;gap:32px;padding:30px 0 42px}
+.journey-kicker{margin:0 0 14px;color:var(--journey-accent);font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+.journey-heading{margin:0;font-size:clamp(52px,8vw,108px);line-height:.83;letter-spacing:-.085em;font-weight:750}
+.journey-heading span{color:var(--journey-accent)}
+.journey-intro{margin:0 0 4px;color:rgba(255,255,255,.58);font-size:13px;line-height:1.85}
+.journey-intro b{color:#fff;font-weight:600}
+.journey-archive{display:grid;grid-template-columns:minmax(220px, .72fr) minmax(0,1.8fr);border-top:1px solid rgba(255,255,255,.2);border-bottom:1px solid rgba(255,255,255,.2);min-height:550px}
+.journey-index{padding:22px 22px 22px 0;border-right:1px solid rgba(255,255,255,.16)}
+.journey-index-label{margin:0 0 19px;color:rgba(255,255,255,.38);font:10px monospace;letter-spacing:1.8px}
+.journey-chapter{position:relative;width:100%;display:grid;grid-template-columns:34px 1fr 16px;align-items:center;gap:9px;padding:16px 10px 16px 0;border:0;border-top:1px solid rgba(255,255,255,.09);background:transparent;color:rgba(255,255,255,.48);text-align:left;cursor:pointer;transition:color .2s ease,padding .25s ease}
+.journey-chapter:last-child{border-bottom:1px solid rgba(255,255,255,.09)}
+.journey-chapter-number{font:11px monospace;color:rgba(255,255,255,.3);transition:color .2s}
+.journey-chapter-name{font-size:12px;line-height:1.45;font-weight:600}
+.journey-chapter-arrow{font-size:14px;opacity:0;transform:translateX(-5px);transition:all .2s}
+.journey-chapter:hover,.journey-chapter[aria-pressed=true]{padding-left:10px;color:#fff}
+.journey-chapter[aria-pressed=true] .journey-chapter-number,.journey-chapter[aria-pressed=true] .journey-chapter-arrow{color:var(--journey-accent);opacity:1;transform:none}
+.journey-chapter[aria-pressed=true] .journey-chapter-name{color:var(--journey-accent)}
+.journey-workspace{min-width:0;padding:22px 0 22px 30px;display:flex;flex-direction:column}
+.journey-workspace-head{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:14px}
+.journey-workspace-label{color:rgba(255,255,255,.4);font:10px monospace;letter-spacing:1.5px;text-transform:uppercase}
+.journey-workspace-state{display:flex;align-items:center;gap:7px;color:rgba(255,255,255,.42);font:9px monospace;letter-spacing:1px}
+.journey-workspace-state:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--journey-accent)}
+.journey-workbench{position:relative;min-height:300px;flex:1;overflow:hidden;background:#11130f;border:1px solid rgba(255,255,255,.14)}
+.journey-workbench:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(135deg,rgba(255,255,255,.025),transparent 40%)}
+.journey-art{position:absolute;inset:0;padding:clamp(18px,3vw,34px);display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:center;animation:journeyFade .35s ease}
+.journey-code{height:100%;min-height:220px;padding:17px 16px;background:#090b09;border:1px solid rgba(255,255,255,.09);color:#a8b19b;font:11px/1.9 ui-monospace,SFMono-Regular,Consolas,monospace;overflow:hidden}
+.journey-code-top{display:flex;gap:5px;margin-bottom:16px}
+.journey-code-top i{width:6px;height:6px;border-radius:50%;background:#60665a}
+.journey-code-line{display:block;white-space:nowrap}
+.journey-code-line em{color:var(--journey-accent);font-style:normal}
+.journey-code-line b{color:#e3e6dc;font-weight:500}
+.journey-preview{min-height:220px;height:100%;display:flex;flex-direction:column;justify-content:center;padding:18px;background:#e8e9e1;color:#171912}
+.journey-preview-bar{display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;border-bottom:1px solid rgba(0,0,0,.15);font-size:8px;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.journey-preview-mark{width:12px;height:12px;background:#d0df00}
+.journey-preview-title{max-width:260px;margin:22px 0 8px;font-size:clamp(20px,3vw,35px);line-height:.98;letter-spacing:-1.8px;font-weight:800}
+.journey-preview-copy{max-width:220px;margin:0;color:#65685f;font-size:9px;line-height:1.6}
+.journey-preview-button{align-self:flex-start;margin-top:17px;padding:8px 12px;background:#171912;color:#fff;font-size:8px;font-weight:700;letter-spacing:.8px}
+.journey-art[data-kind="responsive"] .journey-preview{display:grid;grid-template-columns:1.2fr .8fr;gap:7px;align-items:stretch;padding:12px}
+.journey-device{border:5px solid #171912;border-radius:8px;background:#e9eadf;min-height:140px;padding:12px 8px}
+.journey-device.small{align-self:center;min-height:108px;border-width:4px}
+.journey-device-head{height:7px;width:40%;background:#171912;margin-bottom:14px}
+.journey-device-block{height:34px;background:#cbd0b7;margin-bottom:7px}
+.journey-device-lines{height:4px;width:80%;background:#a4a997;margin:5px 0}
+.journey-art[data-kind="cms"] .journey-preview{display:block;padding:13px}
+.journey-cms-toolbar{display:flex;justify-content:space-between;padding:8px;background:#171912;color:#fff;font-size:8px}
+.journey-cms-layout{display:grid;grid-template-columns:48px 1fr;min-height:150px;background:#f2f2e9}
+.journey-cms-side{background:#d5d8ca;padding:8px 5px}
+.journey-cms-side i{display:block;height:5px;background:#8d9283;margin:7px 0}
+.journey-cms-page{padding:14px}
+.journey-cms-block{height:24px;background:#d5d9c8;margin-bottom:7px}
+.journey-cms-block.large{height:52px;background:#171912}
+.journey-art[data-kind="workflow"]{grid-template-columns:1fr;align-content:center}
+.journey-flow{display:grid;grid-template-columns:repeat(4,1fr);align-items:center;gap:8px}
+.journey-flow-node{position:relative;min-height:88px;display:grid;place-items:center;padding:9px;border:1px solid rgba(208,223,0,.45);background:#151a12;color:#e9ebdf;text-align:center;font-size:9px;line-height:1.5}
+.journey-flow-node strong{display:block;color:var(--journey-accent);font:10px monospace;margin-bottom:5px}
+.journey-flow-node:not(:last-child):after{content:"→";position:absolute;right:-12px;top:50%;z-index:2;color:var(--journey-accent);font-size:14px}
+.journey-art[data-kind="qa"]{grid-template-columns:1fr 1fr}
+.journey-audit{padding:16px;background:#e8e9e1;color:#171912}
+.journey-audit-title{margin:0 0 14px;font-size:11px;font-weight:800;letter-spacing:1px}
+.journey-audit-row{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-top:1px solid rgba(0,0,0,.13);font-size:9px}
+.journey-audit-row b{color:#52621b;font-size:8px;text-transform:uppercase}
+.journey-art-caption{position:absolute;left:clamp(18px,3vw,34px);bottom:12px;color:rgba(255,255,255,.35);font:9px monospace;letter-spacing:1px}
+.journey-description{display:grid;grid-template-columns:1fr minmax(180px,.5fr);gap:24px;padding:24px 0 0}
+.journey-description-meta{margin:0 0 8px;color:var(--journey-accent);font:10px monospace;letter-spacing:1.6px}
+.journey-description h3{margin:0 0 9px;color:#fff;font-size:clamp(23px,3vw,34px);letter-spacing:-1.2px}
+.journey-description-copy{max-width:650px;margin:0;color:rgba(255,255,255,.57);font-size:12px;line-height:1.8}
+.journey-tools{align-self:end;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:7px}
+.journey-tool{padding:7px 9px;border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.65);font-size:9px;letter-spacing:.2px}
+.journey-bottomline{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:34px;padding-top:15px;border-top:1px solid rgba(255,255,255,.13);color:rgba(255,255,255,.35);font:9px monospace;letter-spacing:1.3px}
+.journey-bottomline span:last-child{color:var(--journey-accent)}
+@keyframes journeyFade{from{opacity:.25;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.journey-heading-wrap{grid-template-columns:1fr;gap:17px;padding:25px 0 30px}.journey-intro{max-width:480px}.journey-archive{grid-template-columns:1fr;min-height:0}.journey-index{padding:16px 0;border-right:0;border-bottom:1px solid rgba(255,255,255,.16)}.journey-index-label{margin-bottom:10px}.journey-chapter-list{display:grid;grid-template-columns:1fr 1fr;column-gap:15px}.journey-chapter{padding:12px 4px 12px 0;grid-template-columns:25px 1fr 12px}.journey-chapter-name{font-size:10px}.journey-workspace{padding:19px 0 20px}.journey-workbench{min-height:300px}.journey-description{grid-template-columns:1fr;gap:14px}.journey-tools{justify-content:flex-start}.journey-bottomline{margin-top:24px}}
+@media(max-width:480px){.journey-section{padding:58px 15px 56px}.journey-topline{font-size:8px;letter-spacing:1.1px}.journey-heading{font-size:57px}.journey-chapter-list{column-gap:8px}.journey-chapter-name{font-size:9px}.journey-workbench{min-height:420px}.journey-art{grid-template-columns:1fr;grid-template-rows:1fr 1fr;padding:14px;gap:9px}.journey-code{min-height:175px;font-size:9px;padding:12px}.journey-preview{min-height:175px}.journey-art[data-kind="workflow"]{grid-template-rows:1fr}.journey-flow{grid-template-columns:1fr 1fr}.journey-flow-node{min-height:68px}.journey-flow-node:not(:last-child):after{display:none}.journey-art-caption{bottom:5px;left:14px;font-size:7px}.journey-description{padding-top:18px}}
 </style>
 </head>
 <body>
@@ -467,127 +512,77 @@
     </section>
 
 
-    <section class="journey-section" id="journey-section">
+    <section class="journey-section" id="about">
 <div class="journey-inner">
-<header class="journey-heading-wrap"><div><p class="journey-kicker">THE PROCESS / THE PROGRESS</p><h2 class="journey-heading">MY <span>JOURNEY</span></h2></div><p class="journey-subtitle">A 3D map of the tools, platforms and practical skills that shaped my web development journey.</p></header>
-<div class="journey-universe" id="journey-universe"><canvas class="journey-canvas" id="journey-canvas" aria-label="Interactive three-dimensional map of six web development milestones"></canvas><div class="journey-hud">INTERACTIVE DEVELOPMENT WORLD</div><div class="journey-fps">3D / REAL-TIME</div><div class="journey-hint">MOVE TO EXPLORE &nbsp;·&nbsp; CLICK A STATION TO OPEN</div></div>
-<div class="journey-detail" id="journey-detail" aria-live="polite"><div><div class="journey-detail-top" id="journey-stage">CHAPTER 01 / 06</div><h3 id="journey-detail-title">HTML &amp; CSS Fundamentals</h3><p class="journey-detail-copy" id="journey-detail-copy">Started my web development journey with VS Code, learning to build basic websites and page layouts.</p><div class="journey-detail-lists" id="journey-detail-lists"></div></div><div class="journey-detail-footer"><div class="journey-controls"><button class="journey-nav-btn" id="journey-prev" type="button" disabled>← BACK</button><span class="journey-step-count" id="journey-count">01 / 06</span><button class="journey-nav-btn next" id="journey-next" type="button">NEXT CHAPTER →</button></div></div></div>
+<div class="journey-topline"><span><strong>01—06</strong> &nbsp; DEVELOPMENT LOG</span><span>WEB DEVELOPMENT / FIELD NOTES</span></div>
+<header class="journey-heading-wrap"><div><p class="journey-kicker">A PRACTICAL LEARNING PATH</p><h2 class="journey-heading">MY <span>JOURNEY</span></h2></div><p class="journey-intro">A record of the tools, platforms and processes I have worked with while developing my web skills. <b>Choose a chapter</b> to see what I explored and built.</p></header>
+<div class="journey-archive">
+<nav class="journey-index" aria-label="Journey chapters"><p class="journey-index-label">CHAPTER INDEX / SELECT TO EXPLORE</p><div class="journey-chapter-list">
+<button class="journey-chapter" type="button" data-chapter="0" aria-pressed="true"><span class="journey-chapter-number">01</span><span class="journey-chapter-name">HTML &amp; CSS Fundamentals</span><span class="journey-chapter-arrow">↗</span></button>
+<button class="journey-chapter" type="button" data-chapter="1" aria-pressed="false"><span class="journey-chapter-number">02</span><span class="journey-chapter-name">Bootstrap &amp; JavaScript</span><span class="journey-chapter-arrow">↗</span></button>
+<button class="journey-chapter" type="button" data-chapter="2" aria-pressed="false"><span class="journey-chapter-number">03</span><span class="journey-chapter-name">WordPress &amp; Elementor Pro</span><span class="journey-chapter-arrow">↗</span></button>
+<button class="journey-chapter" type="button" data-chapter="3" aria-pressed="false"><span class="journey-chapter-number">04</span><span class="journey-chapter-name">GoHighLevel Website Development</span><span class="journey-chapter-arrow">↗</span></button>
+<button class="journey-chapter" type="button" data-chapter="4" aria-pressed="false"><span class="journey-chapter-number">05</span><span class="journey-chapter-name">GHL Forms &amp; Automation</span><span class="journey-chapter-arrow">↗</span></button>
+<button class="journey-chapter" type="button" data-chapter="5" aria-pressed="false"><span class="journey-chapter-number">06</span><span class="journey-chapter-name">Testing &amp; Quality Assurance</span><span class="journey-chapter-arrow">↗</span></button>
+</div></nav>
+<div class="journey-workspace">
+<div class="journey-workspace-head"><span class="journey-workspace-label">WORKSPACE / <span id="journey-workspace-number">01</span></span><span class="journey-workspace-state">SELECTED CHAPTER</span></div>
+<div class="journey-workbench" id="journey-workbench" aria-label="Visual example for selected chapter">
+<div class="journey-art" id="journey-art" data-kind="code">
+<div class="journey-code"><div class="journey-code-top"><i></i><i></i><i></i></div><span class="journey-code-line"><em>&lt;section</em> class="<b>hero</b>"&gt;</span><span class="journey-code-line">&nbsp;&nbsp;<em>&lt;h1&gt;</em>Build something</span><span class="journey-code-line">&nbsp;&nbsp;&nbsp;&nbsp>meaningful<em>&lt;/h1&gt;</em></span><span class="journey-code-line">&nbsp;&nbsp;<em>&lt;p&gt;</em>Clean structure.</span><span class="journey-code-line">&nbsp;&nbsp;&nbsp;&nbsp;Clear styling.<em>&lt;/p&gt;</em></span><span class="journey-code-line"><em>&lt;/section&gt;</em></span><br><span class="journey-code-line"><em>.hero</em> {</span><span class="journey-code-line">&nbsp;&nbsp;color: <b>#f4f4ed</b>;</span><span class="journey-code-line">&nbsp;&nbsp;background: <b>#0b0c08</b>;</span><span class="journey-code-line">}</span></div>
+<div class="journey-preview"><div class="journey-preview-bar"><span>PAGE PREVIEW</span><i class="journey-preview-mark"></i></div><h4 class="journey-preview-title">Build with<br>purpose.</h4><p class="journey-preview-copy">A simple layout built with structure, spacing and clear visual hierarchy.</p><span class="journey-preview-button">EXPLORE MORE ↗</span></div>
+<div class="journey-art-caption">01 / STRUCTURE &amp; PRESENTATION</div>
+</div></div>
+<div class="journey-description"><div><p class="journey-description-meta" id="journey-description-meta">CHAPTER 01 — FOUNDATIONS</p><h3 id="journey-description-title">HTML &amp; CSS Fundamentals</h3><p class="journey-description-copy" id="journey-description-copy">Started my web development journey with VS Code, learning to build basic websites and page layouts using HTML and CSS.</p></div><div class="journey-tools" id="journey-tools"><span class="journey-tool">HTML</span><span class="journey-tool">CSS</span><span class="journey-tool">VS CODE</span></div></div>
+</div></div>
+<div class="journey-bottomline"><span>LEARN · BUILD · REFINE</span><span>CONTINUOUS DEVELOPMENT ↗</span></div>
 </div></section>
   </main>
 
 
 
-  <script type="module">
-    import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js";
-    const items=[
-      {title:"HTML & CSS Fundamentals",copy:"Started my web development journey with VS Code, learning to build basic websites and page layouts.",points:["HTML structure and CSS styling","Basic website layouts","Element positioning and design","Demo Website 01 – Reyes"]},
-      {title:"Bootstrap & JavaScript",copy:"Moved on to responsive website development with Bootstrap and the fundamentals of JavaScript.",points:["Bootstrap framework and grid system","Responsive, mobile-friendly layouts","Pre-built components","JavaScript basics"]},
-      {title:"WordPress & Elementor Pro",copy:"Explored WordPress website development and page-building tools through practical projects.",points:["WordPress website development","Elementor and Elementor Pro","Plugin integration and setup","Headers, footers and responsive pages"]},
-      {title:"GoHighLevel Website Development",copy:"Focused on website design, responsive layouts and advanced visual customization in GHL.",points:["Websites and landing pages","Advanced CSS and visual effects","Hover effects, transitions and animations","Desktop, tablet and mobile layouts"]},
-      {title:"GHL Forms & Automation",copy:"Configured forms and automated workflows using contact details, selected options and conditional logic.",points:["Forms and workflow configuration","Conditional and If/Else logic","Email and notification actions","Workflow testing and publishing"]},
-      {title:"Testing & Quality Assurance",copy:"Tested websites, forms and workflows to confirm that layouts and functionality work as expected.",points:["Responsive layout checks","CSS effects and element functionality","Form submission testing","Workflow checks and adjustments"]}
+  <script>
+    const journeyChapters=[
+      {title:"HTML & CSS Fundamentals",meta:"CHAPTER 01 — FOUNDATIONS",copy:"Started my web development journey with VS Code, learning to build basic websites and page layouts using HTML and CSS.",tools:["HTML","CSS","VS CODE"],kind:"code",caption:"01 / STRUCTURE & PRESENTATION",code:['<section class="hero">','  <h1>Build something','    meaningful</h1>','  <p>Clean structure.','    Clear styling.</p>','</section>','','.hero {','  color: #f4f4ed;','  background: #0b0c08;','}'],preview:["Build with","purpose.","A simple layout built with structure, spacing and clear visual hierarchy."]},
+      {title:"Bootstrap & JavaScript",meta:"CHAPTER 02 — RESPONSIVE INTERFACES",copy:"Moved into responsive layouts and interactive components, using Bootstrap's grid and JavaScript fundamentals to make pages work across screen sizes.",tools:["BOOTSTRAP","JAVASCRIPT","RESPONSIVE UI"],kind:"responsive",caption:"02 / ONE LAYOUT · MULTIPLE SCREENS",code:['.container {','  max-width: 1140px;','  margin: auto;','}','','.row {','  display: grid;','  grid-template-columns:','    repeat(12, 1fr);','}','','// adapt to the screen'],preview:["Responsive","by design.","The same content reorganises for desktop, tablet and mobile."]},
+      {title:"WordPress & Elementor Pro",meta:"CHAPTER 03 — CONTENT MANAGEMENT",copy:"Explored WordPress website development and Elementor Pro, building pages through reusable sections, content blocks and responsive controls.",tools:["WORDPRESS","ELEMENTOR","PAGE BUILDING"],kind:"cms",caption:"03 / PAGE BUILDER WORKFLOW",code:['Page: Home','Template: Full Width','','Section / Hero','  Container: Flex','  Heading: H1','  Button: Primary','','Section / Services','  Columns: 3','  Responsive: On'],preview:["A flexible","page system.","Reusable sections help keep layouts consistent and easier to maintain."]},
+      {title:"GoHighLevel Website Development",meta:"CHAPTER 04 — WEBSITE CUSTOMISATION",copy:"Worked on GoHighLevel websites and landing pages, refining layouts with custom CSS, visual effects and responsive adjustments.",tools:["GOHIGHLEVEL","CUSTOM CSS","LANDING PAGES"],kind:"ghl",caption:"04 / CUSTOM PAGE BUILD",code:['.section-custom {','  overflow: hidden;','  position: relative;','}','','.card:hover {','  transform:','    translateY(-4px);','  transition: .25s ease;','}','','/* responsive checks */'],preview:["Designed","to convert.","A focused landing-page layout with clear sections and a deliberate call to action."]},
+      {title:"GHL Forms & Automation",meta:"CHAPTER 05 — FORMS & WORKFLOWS",copy:"Configured forms and workflow logic using contact details, selected options and conditional paths, then tested the expected actions.",tools:["GHL FORMS","IF / ELSE","WORKFLOWS"],kind:"workflow",caption:"05 / CONDITIONAL WORKFLOW",code:['Trigger: Form Submitted','','IF service = "Yes"','  → Create Opportunity','  → Send Notification','ELSE','  → Add Contact Tag','  → Send Follow-up','','Test each path','before publishing.'],preview:["Form","submission","Choose a path","Yes","Continue","No","Follow-up"]},
+      {title:"Testing & Quality Assurance",meta:"CHAPTER 06 — REVIEW & REFINEMENT",copy:"Checked layouts, forms and workflows across devices, testing interactions and correcting issues before considering a page ready.",tools:["RESPONSIVE QA","FORM TESTING","REVIEW"],kind:"qa",caption:"06 / PRE-PUBLISH REVIEW",code:['QA checklist','','[x] Desktop layout','[x] Mobile spacing','[x] Navigation links','[x] Form submission','[x] Button actions','[ ] Final content review','','Status: In review'],preview:["Quality","is a process.","Review the details, test the interactions and refine what does not work."]}
     ];
-    const host=document.getElementById("journey-universe"),canvas=document.getElementById("journey-canvas");
-    const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
-    renderer.setSize(host.clientWidth,host.clientHeight,false);
-    renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
-    renderer.outputColorSpace=THREE.SRGBColorSpace;
-    renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.35;
-    const scene=new THREE.Scene();scene.background=new THREE.Color(0x080b09);scene.fog=new THREE.Fog(0x080b09,22,48);
-    const camera=new THREE.PerspectiveCamera(34,host.clientWidth/host.clientHeight,.1,100);
-    camera.position.set(13,17,18);camera.lookAt(0,0,0);
-    scene.add(new THREE.HemisphereLight(0xb8c7b0,0x10140c,2.1));
-    const key=new THREE.DirectionalLight(0xe7f2c7,3.2);key.position.set(-8,15,9);key.castShadow=true;key.shadow.mapSize.set(2048,2048);scene.add(key);
-    const limeLight=new THREE.PointLight(0xd0df00,28,22);limeLight.position.set(0,3,0);scene.add(limeLight);
-    const cyanLight=new THREE.PointLight(0x8fffe5,12,18);cyanLight.position.set(-8,3,-6);scene.add(cyanLight);
-    const lime=0xd0df00, dark=0x11170e, metal=0x283027;
-    const mat=(color,roughness=.55,metalness=.35,emissive=0,ei=0)=>new THREE.MeshStandardMaterial({color,roughness,metalness,emissive,emissiveIntensity:ei});
-    const floorMat=mat(0x0b100c,.88,.12), edgeMat=mat(lime,.32,.45,lime,.32), bodyMat=mat(0x111812,.38,.72), screenMat=mat(0x17251a,.25,.3,0x9dbb34,.35), whiteMat=mat(0xcbd3c2,.48,.28);
-    const floor=new THREE.Mesh(new THREE.PlaneGeometry(34,27),floorMat);floor.rotation.x=-Math.PI/2;floor.position.y=-.08;floor.receiveShadow=true;scene.add(floor);
-    const grid=new THREE.GridHelper(34,34,0x52602a,0x273323);grid.position.y=-.055;grid.material.transparent=true;grid.material.opacity=.48;scene.add(grid);
-    const world=new THREE.Group();scene.add(world);
-    const stations=[
-      {p:[-8,0,-5],type:"code"},{p:[0,0,-8],type:"devices"},{p:[8,0,-5],type:"wordpress"},
-      {p:[-8,0,5],type:"ghl"},{p:[0,0,8],type:"flow"},{p:[8,0,5],type:"qa"}
-    ];
-    const stationGroups=[];
-    function box(parent,w,h,d,material,x,y,z){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;parent.add(m);return m}
-    function cylinder(parent,r1,r2,h,material,x,y,z,segments=32){const m=new THREE.Mesh(new THREE.CylinderGeometry(r1,r2,h,segments),material);m.position.set(x,y,z);m.castShadow=true;parent.add(m);return m}
-    function line(points,material,r=.025){const curve=new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p)));const mesh=new THREE.Mesh(new THREE.TubeGeometry(curve,50,r,6,false),material);world.add(mesh);return mesh}
-    const wireMat=new THREE.MeshStandardMaterial({color:lime,emissive:lime,emissiveIntensity:1.6,roughness:.3});
-    // Connected illuminated pathways on the world floor
-    stations.forEach(s=>{const [x,,z]=s.p;line([[0,.035,0],[x*.42,.035,z*.08],[x*.42,.035,z*.55],[x,.035,z]],wireMat,.018)});
-    // central processing hub
-    const hub=new THREE.Group();hub.position.set(0,0,0);world.add(hub);
-    cylinder(hub,1.45,1.65,.34,bodyMat,0,.16,0,6);
-    const hubTop=box(hub,1.8,.12,1.8,edgeMat,0,.42,0);hubTop.rotation.y=Math.PI/4;
-    box(hub,1.15,.16,1.15,mat(0xe5f2bb,.22,.4,0xd0df00,.8),0,.56,0);
-    const hubCore=cylinder(hub,.25,.25,.34,wireMat,0,.78,0,6);
-    const hubRing=new THREE.Mesh(new THREE.TorusGeometry(1.12,.018,8,80),wireMat);hubRing.rotation.x=Math.PI/2;hubRing.position.y=.38;hub.add(hubRing);
-    // stations: detailed physical objects rather than CSS mockups
-    function buildStation(type,g){
-      const base=cylinder(g,1.12,1.28,.28,bodyMat,0,.14,0,6);base.rotation.y=Math.PI/6;
-      const plate=box(g,1.75,.07,1.55,edgeMat,0,.31,0);plate.rotation.y=Math.PI/6;
-      box(g,1.52,.08,1.32,mat(0x111910,.5,.5),0,.39,0).rotation.y=Math.PI/6;
-      if(type==="code"){
-        box(g,1.22,.82,.09,bodyMat,0,1.0,-.24);
-        box(g,1.08,.65,.025,screenMat,0,1.02,-.18);
-        for(let i=0;i<5;i++)box(g,.48-i*.025,.025,.018, i%2?whiteMat:edgeMat,-.2,1.23-i*.105,-.15);
-        box(g,.16,.08,.55,metal===0?bodyMat:mat(metal),0,.55,.1);
-        box(g,.65,.06,.42,bodyMat,0,.48,.1);
-      }else if(type==="devices"){
-        // three distinct responsive device screens
-        const device=(x,y,z,w,h)=>{box(g,w,h,.08,bodyMat,x,y,z);box(g,w-.11,h-.13,.025,screenMat,x,y,z+.052);box(g,w*.55,.018,.012,edgeMat,x,y+h*.25,z+.07)};
-        device(-.58,.92,-.1,.56,.72);device(.05,.78,-.1,.78,.95);device(.72,.65,-.1,.36,.7);
-      }else if(type==="wordpress"){
-        // modular CMS blocks and a recognizable W medallion
-        box(g,1.05,.82,.12,bodyMat,0,.94,-.18);
-        box(g,.91,.66,.025,screenMat,0,.96,-.105);
-        cylinder(g,.22,.22,.055,whiteMat,0,1.05,-.06,48);
-        const wmark=box(g,.2,.025,.025,edgeMat,0,1.06,-.025);wmark.rotation.z=-.35;
-        for(let i=0;i<3;i++)box(g,.18,.16,.13,metal===0?bodyMat:mat(metal),-.42+i*.42,.59,.22);
-      }else if(type==="ghl"){
-        // website-builder/server rack
-        for(let i=0;i<3;i++){box(g,.34,1.15,.48,bodyMat,-.48+i*.48,.95,-.12);for(let j=0;j<5;j++)box(g,.19,.025,.018,edgeMat,-.48+i*.48,.55+j*.16,.14)}
-        box(g,1.35,.08,.72,metal===0?bodyMat:mat(metal),0,1.58,-.12);
-      }else if(type==="flow"){
-        // workflow machine: nodes linked by glowing pipes
-        const nodeMat=mat(0x1b2517,.3,.5,lime,.25);
-        const pts=[[-.55,.8,0],[0,1.18,0],[.55,.8,0],[0,.55,.36]];
-        pts.forEach(([x,y,z],i)=>{box(g,.34,.28,.3,i===1?edgeMat:nodeMat,x,y,z);cylinder(g,.07,.07,.035,wireMat,x,y+.17,z,16)});
-        lineLocal(g,[pts[0],pts[1],pts[2]],wireMat,.025);
-        lineLocal(g,[pts[1],pts[3]],wireMat,.025);
-      }else if(type==="qa"){
-        // inspection console with checklist and test gauges
-        box(g,1.18,.9,.12,bodyMat,0,.92,-.16);
-        box(g,1.02,.72,.025,screenMat,0,.94,-.08);
-        for(let i=0;i<4;i++){box(g,.1,.1,.03,edgeMat,-.35,1.18-i*.15,-.045);box(g,.48,.025,.02,whiteMat,.08,1.18-i*.15,-.045)}
-        cylinder(g,.22,.22,.08,wireMat,.65,.55,.1,32);
+    const chapterButtons=[...document.querySelectorAll(".journey-chapter")];
+    const art=document.getElementById("journey-art");
+    function renderChapter(index){
+      const item=journeyChapters[index];
+      chapterButtons.forEach((button,i)=>button.setAttribute("aria-pressed",String(i===index)));
+      document.getElementById("journey-workspace-number").textContent=String(index+1).padStart(2,"0");
+      document.getElementById("journey-description-meta").textContent=item.meta;
+      document.getElementById("journey-description-title").textContent=item.title;
+      document.getElementById("journey-description-copy").textContent=item.copy;
+      document.getElementById("journey-tools").replaceChildren(...item.tools.map(label=>{const tag=document.createElement("span");tag.className="journey-tool";tag.textContent=label;return tag}));
+      art.dataset.kind=item.kind;
+      art.classList.remove("journey-art-in");void art.offsetWidth;art.classList.add("journey-art-in");
+      const code=art.querySelector(".journey-code");
+      const codeLines=item.code.map(line=>{const span=document.createElement("span");span.className="journey-code-line";span.textContent=line||"\u00a0";return span});
+      code.replaceChildren();const dots=document.createElement("div");dots.className="journey-code-top";dots.innerHTML="<i></i><i></i><i></i>";code.append(dots,...codeLines);
+      const preview=art.querySelector(".journey-preview");
+      if(item.kind==="responsive"){
+        preview.innerHTML='<div class="journey-device"><div class="journey-device-head"></div><div class="journey-device-block"></div><div class="journey-device-lines"></div><div class="journey-device-lines"></div></div><div class="journey-device small"><div class="journey-device-head"></div><div class="journey-device-block"></div><div class="journey-device-lines"></div></div>';
+      }else if(item.kind==="cms"||item.kind==="ghl"){
+        preview.innerHTML='<div class="journey-cms-toolbar"><span>PAGE BUILDER</span><span>PREVIEW ↗</span></div><div class="journey-cms-layout"><div class="journey-cms-side"><i></i><i></i><i></i><i></i></div><div class="journey-cms-page"><div class="journey-cms-block large"></div><div class="journey-cms-block"></div><div class="journey-cms-block"></div></div></div>';
+      }else if(item.kind==="workflow"){
+        preview.innerHTML='<div class="journey-flow">'+item.preview.slice(2).map((label,i)=>'<div class="journey-flow-node"><strong>'+String(i+1).padStart(2,"0")+'</strong>'+label+'</div>').join("")+'</div>';
+      }else if(item.kind==="qa"){
+        preview.innerHTML='<div class="journey-audit"><p class="journey-audit-title">PRE-LAUNCH CHECK</p>'+["Desktop layout","Mobile spacing","Navigation","Form submit","Button actions"].map((label,i)=>'<div class="journey-audit-row"><span>'+label+'</span><b>'+(i<4?"Checked":"Review")+'</b></div>').join("")+'</div>';
+      }else{
+        preview.innerHTML='<div class="journey-preview-bar"><span>PAGE PREVIEW</span><i class="journey-preview-mark"></i></div><h4 class="journey-preview-title">'+item.preview[0]+'<br>'+item.preview[1]+'</h4><p class="journey-preview-copy">'+item.preview[2]+'</p><span class="journey-preview-button">EXPLORE MORE ↗</span>';
       }
-      // glowing vertical beacon and floating chapter marker
-      cylinder(g,.035,.035,.48,wireMat,0,1.9,0,12);
-      const orb=new THREE.Mesh(new THREE.SphereGeometry(.105,16,12),new THREE.MeshBasicMaterial({color:0xd0df00}));orb.position.set(0,2.18,0);g.add(orb);
-      const halo=new THREE.Mesh(new THREE.TorusGeometry(.3,.012,6,40),wireMat);halo.rotation.x=Math.PI/2;halo.position.y=2.19;g.add(halo);
-      g.userData.orb=orb;g.userData.halo=halo;
+      let caption=art.querySelector(".journey-art-caption");
+      if(!caption){caption=document.createElement("div");caption.className="journey-art-caption";art.append(caption)}
+      caption.textContent=item.caption;
     }
-    function lineLocal(g,pts,material,r){const c=new THREE.CatmullRomCurve3(pts.map(p=>new THREE.Vector3(...p)));const m=new THREE.Mesh(new THREE.TubeGeometry(c,30,r,6,false),material);g.add(m)}
-    stations.forEach((s,i)=>{const g=new THREE.Group();g.position.set(...s.p);g.userData.index=i;buildStation(s.type,g);world.add(g);stationGroups.push(g)});
-    // subtle perimeter architecture gives the world scale and depth
-    for(let i=0;i<8;i++){const x=-12+i*3.4;box(world,.18,1.8,.18,bodyMat,x,.9,-10.5);box(world,.23,.05,.23,edgeMat,x,1.85,-10.5)}
-    const raycaster=new THREE.Raycaster(),pointer=new THREE.Vector2();let hovered=-1,active=0;
-    const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    function select(i){active=Math.max(0,Math.min(5,i));stationGroups.forEach((g,n)=>{g.userData.selected=n===active;g.scale.setScalar(n===active?1.12:1)});const item=items[active];document.getElementById("journey-stage").textContent="CHAPTER "+String(active+1).padStart(2,"0")+" / 06";document.getElementById("journey-count").textContent=String(active+1).padStart(2,"0")+" / 06";document.getElementById("journey-detail-title").textContent=item.title;document.getElementById("journey-detail-copy").textContent=item.copy;document.getElementById("journey-detail-lists").replaceChildren(...item.points.map(p=>{const e=document.createElement("span");e.className="journey-detail-point";e.textContent=p;return e}));document.getElementById("journey-prev").disabled=active===0;document.getElementById("journey-next").disabled=active===5}
-    function pointerMove(e){const r=canvas.getBoundingClientRect();pointer.x=((e.clientX-r.left)/r.width)*2-1;pointer.y=-((e.clientY-r.top)/r.height)*2+1;raycaster.setFromCamera(pointer,camera);const hits=raycaster.intersectObjects(stationGroups,true);let idx=-1;for(const hit of hits){let o=hit.object;while(o&&o.userData.index===undefined)o=o.parent;if(o&&o.userData.index!==undefined){idx=o.userData.index;break}}hovered=idx;canvas.style.cursor=idx>=0?"pointer":"grab"}
-    canvas.addEventListener("pointermove",pointerMove);
-    canvas.addEventListener("click",()=>{raycaster.setFromCamera(pointer,camera);const hits=raycaster.intersectObjects(stationGroups,true);for(const hit of hits){let o=hit.object;while(o&&o.userData.index===undefined)o=o.parent;if(o&&o.userData.index!==undefined){select(o.userData.index);return}}});
-    document.getElementById("journey-prev").addEventListener("click",()=>select(active-1));
-    document.getElementById("journey-next").addEventListener("click",()=>select(active+1));
-    select(0);
-    let frame=0;
-    function animate(){requestAnimationFrame(animate);const t=performance.now()*.001;if(!reduce){world.rotation.y=Math.sin(t*.11)*.035;hub.rotation.y=t*.16;hubRing.rotation.z=t*.28;stationGroups.forEach((g,i)=>{g.position.y=Math.sin(t*1.1+i*.8)*.035;g.userData.orb.material.color.setHex(i===active||i===hovered?0xffffff:lime);g.userData.halo.scale.setScalar(i===active||i===hovered?1.35:1);});limeLight.intensity=25+Math.sin(t*1.7)*3;}renderer.render(scene,camera)}
-    animate();
-    const resize=new ResizeObserver(()=>{const w=host.clientWidth,h=host.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false);renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2))});resize.observe(host);
+    chapterButtons.forEach((button,index)=>button.addEventListener("click",()=>renderChapter(index)));
+    renderChapter(0);
   </script>
 
   <script>
