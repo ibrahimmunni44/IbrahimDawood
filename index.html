@@ -532,6 +532,65 @@
     @keyframes journey-rule-grow{from{transform:scaleX(0);opacity:.2}to{transform:scaleX(1);opacity:1}}
     @media(prefers-reduced-motion:reduce){.journey-visual:after,.journey-visual:before,.journey-diagram,.journey-tab[aria-selected=true] .journey-tab-icon,.journey-detail-top:after{animation:none!important}}
 
+  
+    /* MY JOURNEY — high-visibility cinematic motion pass */
+    .journey-section{--journey-accent:#d0df00}
+    .journey-heading-wrap{perspective:900px}
+    .journey-kicker{animation:journey-kicker-in .8s cubic-bezier(.2,.8,.2,1) both}
+    .journey-heading{animation:journey-title-in .9s cubic-bezier(.16,1,.3,1) both}
+    .journey-subtitle{animation:journey-subtitle-in 1s .12s cubic-bezier(.16,1,.3,1) both}
+    .journey-stage{perspective:1400px}
+    .journey-tabs{perspective:900px}
+    .journey-tab{transform-style:preserve-3d;backface-visibility:hidden;box-shadow:0 9px 25px rgba(0,0,0,.18);transition:transform .42s cubic-bezier(.2,.8,.2,1),border-color .35s,background .35s,box-shadow .35s}
+    .journey-tab:hover{transform:translate3d(7px,-2px,18px) rotateY(-2deg);box-shadow:0 16px 35px rgba(0,0,0,.32),0 0 22px rgba(208,223,0,.12)}
+    .journey-tab[aria-selected=true]{transform:translate3d(5px,0,22px);box-shadow:inset 4px 0 var(--journey-accent),0 0 0 1px rgba(208,223,0,.2),0 14px 36px rgba(0,0,0,.3),0 0 32px rgba(208,223,0,.17)}
+    .journey-tab[aria-selected=true] .journey-tab-icon{box-shadow:0 0 0 5px rgba(208,223,0,.07),0 0 28px rgba(208,223,0,.32);animation:journey-icon-charge 1.8s ease-in-out infinite}
+    .journey-workspace{min-height:650px;border-color:rgba(208,223,0,.34);box-shadow:0 30px 90px rgba(0,0,0,.48),0 0 45px rgba(208,223,0,.08),inset 0 1px rgba(255,255,255,.08);transform:translateZ(0)}
+    .journey-visual{min-height:330px;background-color:#0b0f08}
+    .journey-visual:before{opacity:.27;background-size:30px 30px}
+    .journey-visual:after{inset:-70% -40%;background:linear-gradient(105deg,transparent 43%,rgba(208,223,0,.03) 47%,rgba(208,223,0,.25) 50%,rgba(208,223,0,.05) 53%,transparent 58%);animation:journey-cinematic-sweep 5.5s ease-in-out infinite}
+    .journey-visual-label{z-index:3;padding:9px 13px;border:1px solid rgba(208,223,0,.28);border-radius:999px;background:rgba(8,12,5,.72);box-shadow:0 0 22px rgba(208,223,0,.08);backdrop-filter:blur(12px)}
+    .journey-diagram{min-height:230px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.3));animation:journey-scene-enter .95s cubic-bezier(.16,1,.3,1) both,journey-scene-hover 5s 1s ease-in-out infinite}
+    .journey-diagram:before{content:"";position:absolute;z-index:-1;width:min(480px,75%);aspect-ratio:1;border:1px solid rgba(208,223,0,.22);border-radius:50%;box-shadow:0 0 40px rgba(208,223,0,.08),inset 0 0 40px rgba(208,223,0,.05);animation:journey-orbit-spin 18s linear infinite}
+    .journey-diagram:after{content:"";position:absolute;z-index:-1;width:min(580px,92%);height:65%;border:1px dashed rgba(208,223,0,.16);border-radius:50%;transform:rotate(-13deg);animation:journey-orbit-spin 28s linear infinite reverse}
+    .journey-diagram>*{animation:journey-object-reveal .8s cubic-bezier(.16,1,.3,1) both}
+    .journey-diagram>*:nth-child(2){animation-delay:.12s}
+    .journey-diagram>*:nth-child(3){animation-delay:.24s}
+    .j-window,.j-preview,.j-device,.j-builder,.j-check-card,.j-node{box-shadow:0 18px 48px rgba(0,0,0,.42),0 0 0 1px rgba(208,223,0,.07);transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .4s,border-color .4s}
+    .journey-diagram:hover .j-window{transform:translateY(-12px) rotateY(-7deg) scale(1.025);box-shadow:0 28px 55px rgba(0,0,0,.48),0 0 30px rgba(208,223,0,.2)}
+    .journey-diagram:hover .j-preview{transform:translateY(10px) rotateY(7deg) scale(1.035);box-shadow:0 25px 48px rgba(0,0,0,.5),0 0 30px rgba(208,223,0,.18)}
+    .journey-diagram:hover .j-builder,.journey-diagram:hover .j-check-card{transform:translateY(-10px) rotateX(3deg);box-shadow:0 28px 60px rgba(0,0,0,.5),0 0 35px rgba(208,223,0,.18)}
+    .journey-detail{position:relative;isolation:isolate;padding:30px 34px 25px;background:linear-gradient(115deg,rgba(208,223,0,.045),transparent 38%),rgba(0,0,0,.24)}
+    .journey-detail:before{content:"";position:absolute;z-index:-1;left:0;top:0;width:100%;height:2px;background:linear-gradient(90deg,transparent,var(--journey-accent),transparent);transform-origin:left;animation:journey-detail-bar 1s ease both}
+    .journey-detail-top{font-size:11px;letter-spacing:2.4px}
+    .journey-detail h3{font-size:clamp(28px,3vw,40px);letter-spacing:-1.5px;animation:journey-text-rise .65s .06s cubic-bezier(.16,1,.3,1) both}
+    .journey-detail-copy{font-size:14px;line-height:1.8;max-width:850px;animation:journey-text-rise .65s .13s cubic-bezier(.16,1,.3,1) both}
+    .journey-detail-lists{gap:12px 28px;margin:22px 0 23px}
+    .journey-detail-point{font-size:12px;padding:8px 10px;border:1px solid rgba(208,223,0,.11);border-radius:8px;background:rgba(255,255,255,.018);animation:journey-point-enter .55s cubic-bezier(.16,1,.3,1) both;transition:transform .3s,border-color .3s,background .3s}
+    .journey-detail-point:nth-child(2){animation-delay:.07s}.journey-detail-point:nth-child(3){animation-delay:.14s}.journey-detail-point:nth-child(4){animation-delay:.21s}
+    .journey-detail-point:hover{transform:translateX(7px);border-color:rgba(208,223,0,.42);background:rgba(208,223,0,.06)}
+    .journey-detail-point:before{flex:0 0 17px}
+    .journey-detail-footer{padding-top:17px}
+    .journey-footer-link{font-size:12px;letter-spacing:.2px;transition:letter-spacing .25s,text-shadow .25s}
+    .journey-footer-link:hover{letter-spacing:.7px;text-shadow:0 0 15px rgba(208,223,0,.45)}
+    .journey-nav-btn{padding:10px 16px;font-size:11px}
+    .journey-nav-btn.next{box-shadow:0 0 22px rgba(208,223,0,.22),inset 0 1px rgba(255,255,255,.35)}
+    @keyframes journey-kicker-in{from{opacity:0;transform:translateY(15px);letter-spacing:8px}to{opacity:1;transform:translateY(0);letter-spacing:2.8px}}
+    @keyframes journey-title-in{from{opacity:0;transform:translateY(35px) rotateX(-18deg);filter:blur(8px)}to{opacity:1;transform:translateY(0) rotateX(0);filter:blur(0)}}
+    @keyframes journey-subtitle-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes journey-icon-charge{0%,100%{box-shadow:0 0 0 4px rgba(208,223,0,.05),0 0 15px rgba(208,223,0,.18)}50%{box-shadow:0 0 0 7px rgba(208,223,0,.1),0 0 32px rgba(208,223,0,.4)}}
+    @keyframes journey-cinematic-sweep{0%,12%{transform:translateX(-85%) rotate(8deg)}72%,100%{transform:translateX(85%) rotate(8deg)}}
+    @keyframes journey-scene-enter{0%{opacity:0;transform:translateY(35px) scale(.86) rotateX(12deg);filter:blur(12px)}70%{opacity:1;transform:translateY(-5px) scale(1.015) rotateX(-2deg);filter:blur(0)}100%{transform:translateY(0) scale(1) rotateX(0)}}
+    @keyframes journey-scene-hover{0%,100%{translate:0 0}50%{translate:0 -8px}}
+    @keyframes journey-orbit-spin{to{rotate:360deg}}
+    @keyframes journey-object-reveal{from{opacity:0;translate:0 22px;scale:.9}to{opacity:1;translate:0 0;scale:1}}
+    @keyframes journey-detail-bar{from{transform:scaleX(0);opacity:.2}to{transform:scaleX(1);opacity:1}}
+    @keyframes journey-text-rise{from{opacity:0;translate:0 18px;filter:blur(4px)}to{opacity:1;translate:0 0;filter:blur(0)}}
+    @keyframes journey-point-enter{from{opacity:0;translate:0 14px;scale:.97}to{opacity:1;translate:0 0;scale:1}}
+    @media(max-width:920px){.journey-workspace{min-height:620px}.journey-visual{min-height:300px}}
+    @media(max-width:600px){.journey-workspace{min-height:0}.journey-visual{min-height:245px}.journey-diagram{min-height:180px}.journey-diagram:before{width:70%}.journey-detail{padding:22px 15px 17px}.journey-detail h3{font-size:25px}.journey-detail-point{font-size:10px;padding:7px 6px}.journey-nav-btn{padding:8px 10px}}
+    @media(prefers-reduced-motion:reduce){.journey-kicker,.journey-heading,.journey-subtitle,.journey-tab[aria-selected=true] .journey-tab-icon,.journey-visual:after,.journey-diagram,.journey-diagram:before,.journey-diagram:after,.journey-diagram>*,.journey-detail:before,.journey-detail h3,.journey-detail-copy,.journey-detail-point{animation:none!important}}
+
   </style>
 </head>
 <body>
