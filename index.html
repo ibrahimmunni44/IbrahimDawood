@@ -487,6 +487,73 @@
 @media(max-width:480px){.journey-task-list{grid-template-columns:1fr}.journey-report-footer{margin-top:35px}}
 
 
+
+    /* MY JOURNEY — interactive chapter showcase inspired by the supplied reference */
+    .journey-section{padding:clamp(66px,7vw,100px) clamp(20px,5vw,76px) 88px;background:#0b0c08;color:#f5f5ef}
+    .journey-inner{width:min(1240px,100%);margin:0 auto}
+    .journey-topline{max-width:100%;border:0;padding-bottom:14px}
+    .journey-heading-wrap{display:block;text-align:center;padding:30px 0 34px}
+    .journey-heading-wrap>div{display:flex;flex-direction:column;align-items:center}
+    .journey-kicker{margin-bottom:15px;color:#d0df00}
+    .journey-heading{font-size:clamp(48px,7vw,86px);line-height:.95;letter-spacing:-.075em}
+    .journey-intro{max-width:590px;margin:18px auto 0;font-size:15px;line-height:1.7}
+    .journey-archive{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 34px;min-height:0;border:0}
+    .journey-index{grid-column:1/-1;padding:0 0 34px;border:0}
+    .journey-index-label{text-align:center;margin:0 0 14px;color:rgba(255,255,255,.4)}
+    .journey-chapter-list{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding:8px;border:1px solid rgba(255,255,255,.11);border-radius:14px;background:#141510}
+    .journey-chapter{width:auto;min-width:0;display:flex;justify-content:center;gap:9px;padding:13px 16px;border:0;border-radius:9px;background:transparent;color:rgba(255,255,255,.58);transition:background .25s,color .25s,transform .25s}
+    .journey-chapter:last-child{border:0}
+    .journey-chapter:hover{padding:13px 16px;color:#fff;background:rgba(255,255,255,.06);transform:translateY(-1px)}
+    .journey-chapter[aria-pressed=true]{padding:13px 16px;color:#10110b;background:#d0df00;box-shadow:0 5px 20px rgba(208,223,0,.17)}
+    .journey-chapter-number{color:inherit;font-size:10px}
+    .journey-chapter-name{font-size:11px;white-space:nowrap}
+    .journey-chapter-arrow{display:none}
+    .journey-workspace{display:contents}
+    .journey-workspace-head{display:none}
+    .journey-description{grid-column:1;grid-row:2;align-self:center;display:block;padding:24px 0}
+    .journey-description-meta{margin-bottom:14px;color:#d0df00}
+    .journey-description h3{max-width:520px;margin-bottom:15px;font-size:clamp(27px,3.4vw,43px);line-height:1.08;letter-spacing:-1.6px}
+    .journey-description-copy{max-width:510px;font-size:15px;line-height:1.8;color:rgba(255,255,255,.66)}
+    .journey-tools{justify-content:flex-start;margin-top:22px}
+    .journey-tool{padding:8px 11px;border-color:rgba(208,223,0,.22);border-radius:4px;color:rgba(255,255,255,.75);font-size:10px}
+    .journey-workbench{grid-column:2;grid-row:2;min-height:350px;border:1px solid rgba(255,255,255,.1);border-radius:13px;background:#151610;box-shadow:0 20px 60px rgba(0,0,0,.22)}
+    .journey-art{padding:20px;gap:12px}
+    .journey-code{border-radius:8px;min-height:260px;font-size:10px}
+    .journey-preview{border-radius:8px;min-height:260px}
+    .journey-art-caption{bottom:8px}
+    .journey-evidence{margin-top:28px;padding-top:23px;border-top:1px solid rgba(255,255,255,.12)}
+    .journey-evidence h4{color:#d0df00}
+    .journey-task-list li{font-size:12px}
+    .journey-project-list a{border-radius:4px}
+    .journey-report-footer{margin-top:42px}
+    @media(max-width:850px){
+      .journey-archive{grid-template-columns:1fr;gap:0}
+      .journey-index{grid-column:1}
+      .journey-description{grid-column:1;grid-row:2;padding:12px 0 22px}
+      .journey-workbench{grid-column:1;grid-row:3;min-height:340px}
+      .journey-chapter-list{justify-content:flex-start}
+      .journey-chapter{flex:1 1 calc(33.333% - 8px)}
+      .journey-chapter-name{white-space:normal}
+    }
+    @media(max-width:520px){
+      .journey-section{padding:55px 15px 60px}
+      .journey-heading-wrap{padding:25px 0 25px}
+      .journey-heading{font-size:54px}
+      .journey-intro{font-size:13px}
+      .journey-chapter-list{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px}
+      .journey-chapter{justify-content:flex-start;padding:12px 9px;gap:6px}
+      .journey-chapter:hover,.journey-chapter[aria-pressed=true]{padding:12px 9px}
+      .journey-chapter-name{font-size:9px;line-height:1.35}
+      .journey-chapter-number{font-size:9px}
+      .journey-workbench{min-height:420px}
+      .journey-art{grid-template-columns:1fr;grid-template-rows:1fr 1fr;padding:13px;gap:8px}
+      .journey-code,.journey-preview{min-height:175px}
+      .journey-art[data-kind="workflow"]{grid-template-rows:1fr}
+      .journey-flow{grid-template-columns:1fr 1fr}
+      .journey-flow-node:not(:last-child):after{display:none}
+      .journey-task-list{grid-template-columns:1fr}
+    }
+
     /* Portfolio sections */
     .portfolio-section{padding:clamp(65px,8vw,108px) clamp(20px,5vw,76px);background:#10110d;color:#f4f4ed}
     .portfolio-inner{width:min(1320px,100%);margin:0 auto}
